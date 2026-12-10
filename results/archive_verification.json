@@ -1,0 +1,16 @@
+{
+  "restored_tables": [
+    [
+      "lab",
+      "gold"
+    ],
+    [
+      "lab",
+      "silver"
+    ]
+  ],
+  "silver_rows": 3894,
+  "gold_rows": 141151,
+  "hw3_rows": 141151,
+  "all_referenced_data_present_in_archive": true
+}

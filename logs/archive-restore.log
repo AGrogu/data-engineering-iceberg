@@ -1,0 +1,20 @@
+ Container iceberg-homework-pipeline-run-4479a1b9f365 Creating 
+ Container iceberg-homework-pipeline-run-4479a1b9f365 Created 
+/usr/local/lib/python3.12/site-packages/pyiceberg/avro/decoder.py:185: UserWarning: Falling back to pure Python Avro decoder, missing Cython implementation
+  warnings.warn("Falling back to pure Python Avro decoder, missing Cython implementation")
+{
+  "restored_tables": [
+    [
+      "lab",
+      "gold"
+    ],
+    [
+      "lab",
+      "silver"
+    ]
+  ],
+  "silver_rows": 3894,
+  "gold_rows": 141151,
+  "hw3_rows": 141151,
+  "all_referenced_data_present_in_archive": true
+}

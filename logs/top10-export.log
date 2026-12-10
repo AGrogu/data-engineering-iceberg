@@ -1,0 +1,11 @@
+ Container iceberg-homework-pipeline-run-21474ab78826 Creating 
+ Container iceberg-homework-pipeline-run-21474ab78826 Created 
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/10 10:21:26 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+/usr/local/lib/python3.12/site-packages/pyiceberg/avro/decoder.py:185: UserWarning: Falling back to pure Python Avro decoder, missing Cython implementation
+  warnings.warn("Falling back to pure Python Avro decoder, missing Cython implementation")
+local top10 published using salary_count descending, skills ascending
+s3 top10 published using salary_count descending, skills ascending

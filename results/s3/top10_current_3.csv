@@ -1,0 +1,11 @@
+stack_size,skills,vacancy_count,salary_count,median_salary_net,minimum_salary_count
+3,"[""Git"", ""PostgreSQL"", ""Python""]",475,223,152250.0,10
+3,"[""Docker"", ""PostgreSQL"", ""Python""]",459,186,180000.0,10
+3,"[""PostgreSQL"", ""Python"", ""SQL""]",364,181,155295.0,10
+3,"[""Docker"", ""Git"", ""Python""]",333,161,170000.0,10
+3,"[""Git"", ""Python"", ""SQL""]",299,156,152250.0,10
+3,"[""Git"", ""Linux"", ""Python""]",344,154,135000.0,10
+3,"[""Django Framework"", ""PostgreSQL"", ""Python""]",429,137,140000.0,10
+3,"[""Django Framework"", ""Git"", ""Python""]",280,136,125000.0,10
+3,"[""Git"", ""Python"", ""Redis""]",217,127,174000.0,10
+3,"[""Docker"", ""Git"", ""PostgreSQL""]",225,123,191400.0,10

@@ -1,0 +1,234 @@
+== Parsed Logical Plan ==
+'Project ['stack_size, 'skills, 'vacancy_count, 'salary_count, CASE WHEN '`>=`('salary_count, 30) THEN 'round('_median, 2) END AS median_salary_net#7512, 30 AS minimum_salary_count#7513]
++- Aggregate [stack_size#7182, skills#7181], [stack_size#7182, skills#7181, count(1) AS vacancy_count#7254L, count(salary#7178) AS salary_count#7255L, median(salary#7178) AS _median#7256]
+   +- Union false, false
+      :- Project [salary#7178, skills#7181, 1 AS stack_size#7182]
+      :  +- Project [salary_net#7176 AS salary#7178, skills#7181]
+      :     +- Generate explode(transform(skills#7173, lambdafunction(array(lambda x_5#7180), lambda x_5#7180, false))), false, [skills#7181]
+      :        +- Filter (size(skills#7173, false) >= 1)
+      :           +- Relation [source#7149,vacancy_id#7150,status#7151,snapshot_date#7152,published_at#7153,area#7154,employer_id#7155,employer_inn#7156,employer_ogrn#7157,employer_name#7158,name#7159,role#7160,sphere#7161,salary_from#7162,salary_to#7163,currency#7164,gross#7165,experience#7166,schedule#7167,employment#7168,key_skills#7169,description#7170,url#7171,published_date#7172,skills#7173,... 3 more fields] parquet
+      :- Project [salary#7183, skills#7187, stack_size#7188]
+      :  +- Project [salary#7183, skills#7187, 2 AS stack_size#7188]
+      :     +- Project [salary_net#7223 AS salary#7183, skills#7187]
+      :        +- Generate explode(flatten(transform(sequence(0, (size(skills#7220, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7185 + 1), (size(skills#7220, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7220[lambda i#7185], skills#7220[lambda j#7186]), lambda j#7186, false)), lambda i#7185, false)))), false, [skills#7187]
+      :           +- Filter (size(skills#7220, false) >= 2)
+      :              +- Relation [source#7196,vacancy_id#7197,status#7198,snapshot_date#7199,published_at#7200,area#7201,employer_id#7202,employer_inn#7203,employer_ogrn#7204,employer_name#7205,name#7206,role#7207,sphere#7208,salary_from#7209,salary_to#7210,currency#7211,gross#7212,experience#7213,schedule#7214,employment#7215,key_skills#7216,description#7217,url#7218,published_date#7219,skills#7220,... 3 more fields] parquet
+      +- Project [salary#7189, skills#7194, stack_size#7195]
+         +- Project [salary#7189, skills#7194, 3 AS stack_size#7195]
+            +- Project [salary_net#7252 AS salary#7189, skills#7194]
+               +- Generate explode(flatten(flatten(transform(sequence(0, (size(skills#7249, false) - 3), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7191 + 1), (size(skills#7249, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda j#7192 + 1), (size(skills#7249, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7249[lambda i#7191], skills#7249[lambda j#7192], skills#7249[lambda k#7193]), lambda k#7193, false)), lambda j#7192, false)), lambda i#7191, false))))), false, [skills#7194]
+                  +- Filter (size(skills#7249, false) >= 3)
+                     +- Relation [source#7225,vacancy_id#7226,status#7227,snapshot_date#7228,published_at#7229,area#7230,employer_id#7231,employer_inn#7232,employer_ogrn#7233,employer_name#7234,name#7235,role#7236,sphere#7237,salary_from#7238,salary_to#7239,currency#7240,gross#7241,experience#7242,schedule#7243,employment#7244,key_skills#7245,description#7246,url#7247,published_date#7248,skills#7249,... 3 more fields] parquet
+
+== Analyzed Logical Plan ==
+stack_size: int, skills: array<string>, vacancy_count: bigint, salary_count: bigint, median_salary_net: double, minimum_salary_count: int
+Project [stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, CASE WHEN (salary_count#7255L >= cast(30 as bigint)) THEN round(_median#7256, 2) END AS median_salary_net#7512, 30 AS minimum_salary_count#7513]
++- Aggregate [stack_size#7182, skills#7181], [stack_size#7182, skills#7181, count(1) AS vacancy_count#7254L, count(salary#7178) AS salary_count#7255L, median(salary#7178) AS _median#7256]
+   +- Union false, false
+      :- Project [salary#7178, skills#7181, 1 AS stack_size#7182]
+      :  +- Project [salary_net#7176 AS salary#7178, skills#7181]
+      :     +- Generate explode(transform(skills#7173, lambdafunction(array(lambda x_5#7180), lambda x_5#7180, false))), false, [skills#7181]
+      :        +- Filter (size(skills#7173, false) >= 1)
+      :           +- Relation [source#7149,vacancy_id#7150,status#7151,snapshot_date#7152,published_at#7153,area#7154,employer_id#7155,employer_inn#7156,employer_ogrn#7157,employer_name#7158,name#7159,role#7160,sphere#7161,salary_from#7162,salary_to#7163,currency#7164,gross#7165,experience#7166,schedule#7167,employment#7168,key_skills#7169,description#7170,url#7171,published_date#7172,skills#7173,... 3 more fields] parquet
+      :- Project [salary#7183, skills#7187, stack_size#7188]
+      :  +- Project [salary#7183, skills#7187, 2 AS stack_size#7188]
+      :     +- Project [salary_net#7223 AS salary#7183, skills#7187]
+      :        +- Generate explode(flatten(transform(sequence(0, (size(skills#7220, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7185 + 1), (size(skills#7220, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7220[lambda i#7185], skills#7220[lambda j#7186]), lambda j#7186, false)), lambda i#7185, false)))), false, [skills#7187]
+      :           +- Filter (size(skills#7220, false) >= 2)
+      :              +- Relation [source#7196,vacancy_id#7197,status#7198,snapshot_date#7199,published_at#7200,area#7201,employer_id#7202,employer_inn#7203,employer_ogrn#7204,employer_name#7205,name#7206,role#7207,sphere#7208,salary_from#7209,salary_to#7210,currency#7211,gross#7212,experience#7213,schedule#7214,employment#7215,key_skills#7216,description#7217,url#7218,published_date#7219,skills#7220,... 3 more fields] parquet
+      +- Project [salary#7189, skills#7194, stack_size#7195]
+         +- Project [salary#7189, skills#7194, 3 AS stack_size#7195]
+            +- Project [salary_net#7252 AS salary#7189, skills#7194]
+               +- Generate explode(flatten(flatten(transform(sequence(0, (size(skills#7249, false) - 3), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7191 + 1), (size(skills#7249, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda j#7192 + 1), (size(skills#7249, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7249[lambda i#7191], skills#7249[lambda j#7192], skills#7249[lambda k#7193]), lambda k#7193, false)), lambda j#7192, false)), lambda i#7191, false))))), false, [skills#7194]
+                  +- Filter (size(skills#7249, false) >= 3)
+                     +- Relation [source#7225,vacancy_id#7226,status#7227,snapshot_date#7228,published_at#7229,area#7230,employer_id#7231,employer_inn#7232,employer_ogrn#7233,employer_name#7234,name#7235,role#7236,sphere#7237,salary_from#7238,salary_to#7239,currency#7240,gross#7241,experience#7242,schedule#7243,employment#7244,key_skills#7245,description#7246,url#7247,published_date#7248,skills#7249,... 3 more fields] parquet
+
+== Optimized Logical Plan ==
+InMemoryRelation [stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, median_salary_net#7512, minimum_salary_count#7513], StorageLevel(disk, memory, deserialized, 1 replicas)
+   +- AdaptiveSparkPlan isFinalPlan=true
+      +- == Final Plan ==
+         ResultQueryStage 1
+         +- *(1) Project [stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, CASE WHEN (salary_count#7255L >= 30) THEN round(_median#7256, 2) END AS median_salary_net#7512, 30 AS minimum_salary_count#7513]
+            +- TableCacheQueryStage 0
+               +- InMemoryTableScan [_median#7256, salary_count#7255L, skills#7181, stack_size#7182, vacancy_count#7254L]
+                     +- InMemoryRelation [stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, _median#7256], StorageLevel(disk, memory, deserialized, 1 replicas)
+                           +- AdaptiveSparkPlan isFinalPlan=true
+                     +- == Final Plan ==
+                        ResultQueryStage 1
+                        +- ObjectHashAggregate(keys=[stack_size#7182, skills#7181], functions=[count(1), count(salary#7178), percentile(salary#7178, 0.5, 1, 0, 0, false)], output=[stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, _median#7256])
+                           +- ShuffleQueryStage 0
+                              +- Exchange hashpartitioning(stack_size#7182, skills#7181, 8), ENSURE_REQUIREMENTS, [plan_id=691]
+                                 +- ObjectHashAggregate(keys=[stack_size#7182, skills#7181], functions=[partial_count(1), partial_count(salary#7178), partial_percentile(salary#7178, 0.5, 1, 0, 0, false)], output=[stack_size#7182, skills#7181, count#7266L, count#7267L, buf#7268])
+                                    +- Union
+                                       :- *(2) Project [salary_net#7176 AS salary#7178, skills#7181, 1 AS stack_size#7182]
+                                       :  +- Generate explode(transform(skills#7173, lambdafunction(array(lambda x_5#7180), lambda x_5#7180, false))), [salary_net#7176], false, [skills#7181]
+                                       :     +- *(1) Filter (size(skills#7173, false) >= 1)
+                                       :        +- *(1) ColumnarToRow
+                                       :           +- FileScan parquet [skills#7173,salary_net#7176] Batched: true, DataFilters: [(size(skills#7173, false) >= 1)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                                       :- *(4) Project [salary_net#7223 AS salary#7183, skills#7187, 2 AS stack_size#7188]
+                                       :  +- Generate explode(flatten(transform(sequence(0, (size(skills#7220, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7185 + 1), (size(skills#7220, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7220[lambda i#7185], skills#7220[lambda j#7186]), lambda j#7186, false)), lambda i#7185, false)))), [salary_net#7223], false, [skills#7187]
+                                       :     +- *(3) Filter (size(skills#7220, false) >= 2)
+                                       :        +- *(3) ColumnarToRow
+                                       :           +- FileScan parquet [skills#7220,salary_net#7223] Batched: true, DataFilters: [(size(skills#7220, false) >= 2)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                                       +- *(6) Project [salary_net#7252 AS salary#7189, skills#7194, 3 AS stack_size#7195]
+                                          +- Generate explode(flatten(flatten(transform(sequence(0, (size(skills#7249, false) - 3), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7191 + 1), (size(skills#7249, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda j#7192 + 1), (size(skills#7249, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7249[lambda i#7191], skills#7249[lambda j#7192], skills#7249[lambda k#7193]), lambda k#7193, false)), lambda j#7192, false)), lambda i#7191, false))))), [salary_net#7252], false, [skills#7194]
+                                             +- *(5) Filter (size(skills#7249, false) >= 3)
+                                                +- *(5) ColumnarToRow
+                                                   +- FileScan parquet [skills#7249,salary_net#7252] Batched: true, DataFilters: [(size(skills#7249, false) >= 3)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                     +- == Initial Plan ==
+                        ObjectHashAggregate(keys=[stack_size#7182, skills#7181], functions=[count(1), count(salary#7178), percentile(salary#7178, 0.5, 1, 0, 0, false)], output=[stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, _median#7256])
+                        +- Exchange hashpartitioning(stack_size#7182, skills#7181, 8), ENSURE_REQUIREMENTS, [plan_id=601]
+                           +- ObjectHashAggregate(keys=[stack_size#7182, skills#7181], functions=[partial_count(1), partial_count(salary#7178), partial_percentile(salary#7178, 0.5, 1, 0, 0, false)], output=[stack_size#7182, skills#7181, count#7266L, count#7267L, buf#7268])
+                              +- Union
+                                 :- Project [salary_net#7176 AS salary#7178, skills#7181, 1 AS stack_size#7182]
+                                 :  +- Generate explode(transform(skills#7173, lambdafunction(array(lambda x_5#7180), lambda x_5#7180, false))), [salary_net#7176], false, [skills#7181]
+                                 :     +- Filter (size(skills#7173, false) >= 1)
+                                 :        +- FileScan parquet [skills#7173,salary_net#7176] Batched: true, DataFilters: [(size(skills#7173, false) >= 1)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                                 :- Project [salary_net#7223 AS salary#7183, skills#7187, 2 AS stack_size#7188]
+                                 :  +- Generate explode(flatten(transform(sequence(0, (size(skills#7220, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7185 + 1), (size(skills#7220, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7220[lambda i#7185], skills#7220[lambda j#7186]), lambda j#7186, false)), lambda i#7185, false)))), [salary_net#7223], false, [skills#7187]
+                                 :     +- Filter (size(skills#7220, false) >= 2)
+                                 :        +- FileScan parquet [skills#7220,salary_net#7223] Batched: true, DataFilters: [(size(skills#7220, false) >= 2)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                                 +- Project [salary_net#7252 AS salary#7189, skills#7194, 3 AS stack_size#7195]
+                                    +- Generate explode(flatten(flatten(transform(sequence(0, (size(skills#7249, false) - 3), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7191 + 1), (size(skills#7249, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda j#7192 + 1), (size(skills#7249, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7249[lambda i#7191], skills#7249[lambda j#7192], skills#7249[lambda k#7193]), lambda k#7193, false)), lambda j#7192, false)), lambda i#7191, false))))), [salary_net#7252], false, [skills#7194]
+                                       +- Filter (size(skills#7249, false) >= 3)
+                                          +- FileScan parquet [skills#7249,salary_net#7252] Batched: true, DataFilters: [(size(skills#7249, false) >= 3)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+      +- == Initial Plan ==
+         Project [stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, CASE WHEN (salary_count#7255L >= 30) THEN round(_median#7256, 2) END AS median_salary_net#7512, 30 AS minimum_salary_count#7513]
+         +- InMemoryTableScan [_median#7256, salary_count#7255L, skills#7181, stack_size#7182, vacancy_count#7254L]
+               +- InMemoryRelation [stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, _median#7256], StorageLevel(disk, memory, deserialized, 1 replicas)
+                     +- AdaptiveSparkPlan isFinalPlan=true
+               +- == Final Plan ==
+                  ResultQueryStage 1
+                  +- ObjectHashAggregate(keys=[stack_size#7182, skills#7181], functions=[count(1), count(salary#7178), percentile(salary#7178, 0.5, 1, 0, 0, false)], output=[stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, _median#7256])
+                     +- ShuffleQueryStage 0
+                        +- Exchange hashpartitioning(stack_size#7182, skills#7181, 8), ENSURE_REQUIREMENTS, [plan_id=691]
+                           +- ObjectHashAggregate(keys=[stack_size#7182, skills#7181], functions=[partial_count(1), partial_count(salary#7178), partial_percentile(salary#7178, 0.5, 1, 0, 0, false)], output=[stack_size#7182, skills#7181, count#7266L, count#7267L, buf#7268])
+                              +- Union
+                                 :- *(2) Project [salary_net#7176 AS salary#7178, skills#7181, 1 AS stack_size#7182]
+                                 :  +- Generate explode(transform(skills#7173, lambdafunction(array(lambda x_5#7180), lambda x_5#7180, false))), [salary_net#7176], false, [skills#7181]
+                                 :     +- *(1) Filter (size(skills#7173, false) >= 1)
+                                 :        +- *(1) ColumnarToRow
+                                 :           +- FileScan parquet [skills#7173,salary_net#7176] Batched: true, DataFilters: [(size(skills#7173, false) >= 1)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                                 :- *(4) Project [salary_net#7223 AS salary#7183, skills#7187, 2 AS stack_size#7188]
+                                 :  +- Generate explode(flatten(transform(sequence(0, (size(skills#7220, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7185 + 1), (size(skills#7220, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7220[lambda i#7185], skills#7220[lambda j#7186]), lambda j#7186, false)), lambda i#7185, false)))), [salary_net#7223], false, [skills#7187]
+                                 :     +- *(3) Filter (size(skills#7220, false) >= 2)
+                                 :        +- *(3) ColumnarToRow
+                                 :           +- FileScan parquet [skills#7220,salary_net#7223] Batched: true, DataFilters: [(size(skills#7220, false) >= 2)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                                 +- *(6) Project [salary_net#7252 AS salary#7189, skills#7194, 3 AS stack_size#7195]
+                                    +- Generate explode(flatten(flatten(transform(sequence(0, (size(skills#7249, false) - 3), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7191 + 1), (size(skills#7249, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda j#7192 + 1), (size(skills#7249, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7249[lambda i#7191], skills#7249[lambda j#7192], skills#7249[lambda k#7193]), lambda k#7193, false)), lambda j#7192, false)), lambda i#7191, false))))), [salary_net#7252], false, [skills#7194]
+                                       +- *(5) Filter (size(skills#7249, false) >= 3)
+                                          +- *(5) ColumnarToRow
+                                             +- FileScan parquet [skills#7249,salary_net#7252] Batched: true, DataFilters: [(size(skills#7249, false) >= 3)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+               +- == Initial Plan ==
+                  ObjectHashAggregate(keys=[stack_size#7182, skills#7181], functions=[count(1), count(salary#7178), percentile(salary#7178, 0.5, 1, 0, 0, false)], output=[stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, _median#7256])
+                  +- Exchange hashpartitioning(stack_size#7182, skills#7181, 8), ENSURE_REQUIREMENTS, [plan_id=601]
+                     +- ObjectHashAggregate(keys=[stack_size#7182, skills#7181], functions=[partial_count(1), partial_count(salary#7178), partial_percentile(salary#7178, 0.5, 1, 0, 0, false)], output=[stack_size#7182, skills#7181, count#7266L, count#7267L, buf#7268])
+                        +- Union
+                           :- Project [salary_net#7176 AS salary#7178, skills#7181, 1 AS stack_size#7182]
+                           :  +- Generate explode(transform(skills#7173, lambdafunction(array(lambda x_5#7180), lambda x_5#7180, false))), [salary_net#7176], false, [skills#7181]
+                           :     +- Filter (size(skills#7173, false) >= 1)
+                           :        +- FileScan parquet [skills#7173,salary_net#7176] Batched: true, DataFilters: [(size(skills#7173, false) >= 1)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                           :- Project [salary_net#7223 AS salary#7183, skills#7187, 2 AS stack_size#7188]
+                           :  +- Generate explode(flatten(transform(sequence(0, (size(skills#7220, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7185 + 1), (size(skills#7220, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7220[lambda i#7185], skills#7220[lambda j#7186]), lambda j#7186, false)), lambda i#7185, false)))), [salary_net#7223], false, [skills#7187]
+                           :     +- Filter (size(skills#7220, false) >= 2)
+                           :        +- FileScan parquet [skills#7220,salary_net#7223] Batched: true, DataFilters: [(size(skills#7220, false) >= 2)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                           +- Project [salary_net#7252 AS salary#7189, skills#7194, 3 AS stack_size#7195]
+                              +- Generate explode(flatten(flatten(transform(sequence(0, (size(skills#7249, false) - 3), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7191 + 1), (size(skills#7249, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda j#7192 + 1), (size(skills#7249, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7249[lambda i#7191], skills#7249[lambda j#7192], skills#7249[lambda k#7193]), lambda k#7193, false)), lambda j#7192, false)), lambda i#7191, false))))), [salary_net#7252], false, [skills#7194]
+                                 +- Filter (size(skills#7249, false) >= 3)
+                                    +- FileScan parquet [skills#7249,salary_net#7252] Batched: true, DataFilters: [(size(skills#7249, false) >= 3)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- InMemoryTableScan [stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, median_salary_net#7512, minimum_salary_count#7513]
+      +- InMemoryRelation [stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, median_salary_net#7512, minimum_salary_count#7513], StorageLevel(disk, memory, deserialized, 1 replicas)
+            +- AdaptiveSparkPlan isFinalPlan=true
+               +- == Final Plan ==
+                  ResultQueryStage 1
+                  +- *(1) Project [stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, CASE WHEN (salary_count#7255L >= 30) THEN round(_median#7256, 2) END AS median_salary_net#7512, 30 AS minimum_salary_count#7513]
+                     +- TableCacheQueryStage 0
+                        +- InMemoryTableScan [_median#7256, salary_count#7255L, skills#7181, stack_size#7182, vacancy_count#7254L]
+                              +- InMemoryRelation [stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, _median#7256], StorageLevel(disk, memory, deserialized, 1 replicas)
+                                    +- AdaptiveSparkPlan isFinalPlan=true
+                     +- == Final Plan ==
+                        ResultQueryStage 1
+                        +- ObjectHashAggregate(keys=[stack_size#7182, skills#7181], functions=[count(1), count(salary#7178), percentile(salary#7178, 0.5, 1, 0, 0, false)], output=[stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, _median#7256])
+                           +- ShuffleQueryStage 0
+                              +- Exchange hashpartitioning(stack_size#7182, skills#7181, 8), ENSURE_REQUIREMENTS, [plan_id=691]
+                                 +- ObjectHashAggregate(keys=[stack_size#7182, skills#7181], functions=[partial_count(1), partial_count(salary#7178), partial_percentile(salary#7178, 0.5, 1, 0, 0, false)], output=[stack_size#7182, skills#7181, count#7266L, count#7267L, buf#7268])
+                                    +- Union
+                                       :- *(2) Project [salary_net#7176 AS salary#7178, skills#7181, 1 AS stack_size#7182]
+                                       :  +- Generate explode(transform(skills#7173, lambdafunction(array(lambda x_5#7180), lambda x_5#7180, false))), [salary_net#7176], false, [skills#7181]
+                                       :     +- *(1) Filter (size(skills#7173, false) >= 1)
+                                       :        +- *(1) ColumnarToRow
+                                       :           +- FileScan parquet [skills#7173,salary_net#7176] Batched: true, DataFilters: [(size(skills#7173, false) >= 1)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                                       :- *(4) Project [salary_net#7223 AS salary#7183, skills#7187, 2 AS stack_size#7188]
+                                       :  +- Generate explode(flatten(transform(sequence(0, (size(skills#7220, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7185 + 1), (size(skills#7220, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7220[lambda i#7185], skills#7220[lambda j#7186]), lambda j#7186, false)), lambda i#7185, false)))), [salary_net#7223], false, [skills#7187]
+                                       :     +- *(3) Filter (size(skills#7220, false) >= 2)
+                                       :        +- *(3) ColumnarToRow
+                                       :           +- FileScan parquet [skills#7220,salary_net#7223] Batched: true, DataFilters: [(size(skills#7220, false) >= 2)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                                       +- *(6) Project [salary_net#7252 AS salary#7189, skills#7194, 3 AS stack_size#7195]
+                                          +- Generate explode(flatten(flatten(transform(sequence(0, (size(skills#7249, false) - 3), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7191 + 1), (size(skills#7249, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda j#7192 + 1), (size(skills#7249, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7249[lambda i#7191], skills#7249[lambda j#7192], skills#7249[lambda k#7193]), lambda k#7193, false)), lambda j#7192, false)), lambda i#7191, false))))), [salary_net#7252], false, [skills#7194]
+                                             +- *(5) Filter (size(skills#7249, false) >= 3)
+                                                +- *(5) ColumnarToRow
+                                                   +- FileScan parquet [skills#7249,salary_net#7252] Batched: true, DataFilters: [(size(skills#7249, false) >= 3)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                     +- == Initial Plan ==
+                        ObjectHashAggregate(keys=[stack_size#7182, skills#7181], functions=[count(1), count(salary#7178), percentile(salary#7178, 0.5, 1, 0, 0, false)], output=[stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, _median#7256])
+                        +- Exchange hashpartitioning(stack_size#7182, skills#7181, 8), ENSURE_REQUIREMENTS, [plan_id=601]
+                           +- ObjectHashAggregate(keys=[stack_size#7182, skills#7181], functions=[partial_count(1), partial_count(salary#7178), partial_percentile(salary#7178, 0.5, 1, 0, 0, false)], output=[stack_size#7182, skills#7181, count#7266L, count#7267L, buf#7268])
+                              +- Union
+                                 :- Project [salary_net#7176 AS salary#7178, skills#7181, 1 AS stack_size#7182]
+                                 :  +- Generate explode(transform(skills#7173, lambdafunction(array(lambda x_5#7180), lambda x_5#7180, false))), [salary_net#7176], false, [skills#7181]
+                                 :     +- Filter (size(skills#7173, false) >= 1)
+                                 :        +- FileScan parquet [skills#7173,salary_net#7176] Batched: true, DataFilters: [(size(skills#7173, false) >= 1)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                                 :- Project [salary_net#7223 AS salary#7183, skills#7187, 2 AS stack_size#7188]
+                                 :  +- Generate explode(flatten(transform(sequence(0, (size(skills#7220, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7185 + 1), (size(skills#7220, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7220[lambda i#7185], skills#7220[lambda j#7186]), lambda j#7186, false)), lambda i#7185, false)))), [salary_net#7223], false, [skills#7187]
+                                 :     +- Filter (size(skills#7220, false) >= 2)
+                                 :        +- FileScan parquet [skills#7220,salary_net#7223] Batched: true, DataFilters: [(size(skills#7220, false) >= 2)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                                 +- Project [salary_net#7252 AS salary#7189, skills#7194, 3 AS stack_size#7195]
+                                    +- Generate explode(flatten(flatten(transform(sequence(0, (size(skills#7249, false) - 3), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7191 + 1), (size(skills#7249, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda j#7192 + 1), (size(skills#7249, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7249[lambda i#7191], skills#7249[lambda j#7192], skills#7249[lambda k#7193]), lambda k#7193, false)), lambda j#7192, false)), lambda i#7191, false))))), [salary_net#7252], false, [skills#7194]
+                                       +- Filter (size(skills#7249, false) >= 3)
+                                          +- FileScan parquet [skills#7249,salary_net#7252] Batched: true, DataFilters: [(size(skills#7249, false) >= 3)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+               +- == Initial Plan ==
+                  Project [stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, CASE WHEN (salary_count#7255L >= 30) THEN round(_median#7256, 2) END AS median_salary_net#7512, 30 AS minimum_salary_count#7513]
+                  +- InMemoryTableScan [_median#7256, salary_count#7255L, skills#7181, stack_size#7182, vacancy_count#7254L]
+                        +- InMemoryRelation [stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, _median#7256], StorageLevel(disk, memory, deserialized, 1 replicas)
+                              +- AdaptiveSparkPlan isFinalPlan=true
+               +- == Final Plan ==
+                  ResultQueryStage 1
+                  +- ObjectHashAggregate(keys=[stack_size#7182, skills#7181], functions=[count(1), count(salary#7178), percentile(salary#7178, 0.5, 1, 0, 0, false)], output=[stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, _median#7256])
+                     +- ShuffleQueryStage 0
+                        +- Exchange hashpartitioning(stack_size#7182, skills#7181, 8), ENSURE_REQUIREMENTS, [plan_id=691]
+                           +- ObjectHashAggregate(keys=[stack_size#7182, skills#7181], functions=[partial_count(1), partial_count(salary#7178), partial_percentile(salary#7178, 0.5, 1, 0, 0, false)], output=[stack_size#7182, skills#7181, count#7266L, count#7267L, buf#7268])
+                              +- Union
+                                 :- *(2) Project [salary_net#7176 AS salary#7178, skills#7181, 1 AS stack_size#7182]
+                                 :  +- Generate explode(transform(skills#7173, lambdafunction(array(lambda x_5#7180), lambda x_5#7180, false))), [salary_net#7176], false, [skills#7181]
+                                 :     +- *(1) Filter (size(skills#7173, false) >= 1)
+                                 :        +- *(1) ColumnarToRow
+                                 :           +- FileScan parquet [skills#7173,salary_net#7176] Batched: true, DataFilters: [(size(skills#7173, false) >= 1)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                                 :- *(4) Project [salary_net#7223 AS salary#7183, skills#7187, 2 AS stack_size#7188]
+                                 :  +- Generate explode(flatten(transform(sequence(0, (size(skills#7220, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7185 + 1), (size(skills#7220, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7220[lambda i#7185], skills#7220[lambda j#7186]), lambda j#7186, false)), lambda i#7185, false)))), [salary_net#7223], false, [skills#7187]
+                                 :     +- *(3) Filter (size(skills#7220, false) >= 2)
+                                 :        +- *(3) ColumnarToRow
+                                 :           +- FileScan parquet [skills#7220,salary_net#7223] Batched: true, DataFilters: [(size(skills#7220, false) >= 2)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                                 +- *(6) Project [salary_net#7252 AS salary#7189, skills#7194, 3 AS stack_size#7195]
+                                    +- Generate explode(flatten(flatten(transform(sequence(0, (size(skills#7249, false) - 3), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7191 + 1), (size(skills#7249, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda j#7192 + 1), (size(skills#7249, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7249[lambda i#7191], skills#7249[lambda j#7192], skills#7249[lambda k#7193]), lambda k#7193, false)), lambda j#7192, false)), lambda i#7191, false))))), [salary_net#7252], false, [skills#7194]
+                                       +- *(5) Filter (size(skills#7249, false) >= 3)
+                                          +- *(5) ColumnarToRow
+                                             +- FileScan parquet [skills#7249,salary_net#7252] Batched: true, DataFilters: [(size(skills#7249, false) >= 3)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+               +- == Initial Plan ==
+                  ObjectHashAggregate(keys=[stack_size#7182, skills#7181], functions=[count(1), count(salary#7178), percentile(salary#7178, 0.5, 1, 0, 0, false)], output=[stack_size#7182, skills#7181, vacancy_count#7254L, salary_count#7255L, _median#7256])
+                  +- Exchange hashpartitioning(stack_size#7182, skills#7181, 8), ENSURE_REQUIREMENTS, [plan_id=601]
+                     +- ObjectHashAggregate(keys=[stack_size#7182, skills#7181], functions=[partial_count(1), partial_count(salary#7178), partial_percentile(salary#7178, 0.5, 1, 0, 0, false)], output=[stack_size#7182, skills#7181, count#7266L, count#7267L, buf#7268])
+                        +- Union
+                           :- Project [salary_net#7176 AS salary#7178, skills#7181, 1 AS stack_size#7182]
+                           :  +- Generate explode(transform(skills#7173, lambdafunction(array(lambda x_5#7180), lambda x_5#7180, false))), [salary_net#7176], false, [skills#7181]
+                           :     +- Filter (size(skills#7173, false) >= 1)
+                           :        +- FileScan parquet [skills#7173,salary_net#7176] Batched: true, DataFilters: [(size(skills#7173, false) >= 1)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                           :- Project [salary_net#7223 AS salary#7183, skills#7187, 2 AS stack_size#7188]
+                           :  +- Generate explode(flatten(transform(sequence(0, (size(skills#7220, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7185 + 1), (size(skills#7220, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7220[lambda i#7185], skills#7220[lambda j#7186]), lambda j#7186, false)), lambda i#7185, false)))), [salary_net#7223], false, [skills#7187]
+                           :     +- Filter (size(skills#7220, false) >= 2)
+                           :        +- FileScan parquet [skills#7220,salary_net#7223] Batched: true, DataFilters: [(size(skills#7220, false) >= 2)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+                           +- Project [salary_net#7252 AS salary#7189, skills#7194, 3 AS stack_size#7195]
+                              +- Generate explode(flatten(flatten(transform(sequence(0, (size(skills#7249, false) - 3), None, Some(UTC)), lambdafunction(transform(sequence((lambda i#7191 + 1), (size(skills#7249, false) - 2), None, Some(UTC)), lambdafunction(transform(sequence((lambda j#7192 + 1), (size(skills#7249, false) - 1), None, Some(UTC)), lambdafunction(array(skills#7249[lambda i#7191], skills#7249[lambda j#7192], skills#7249[lambda k#7193]), lambda k#7193, false)), lambda j#7192, false)), lambda i#7191, false))))), [salary_net#7252], false, [skills#7194]
+                                 +- Filter (size(skills#7249, false) >= 3)
+                                    +- FileScan parquet [skills#7249,salary_net#7252] Batched: true, DataFilters: [(size(skills#7249, false) >= 3)], Format: Parquet, Location: InMemoryFileIndex(10 paths)[file:/state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c6..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>

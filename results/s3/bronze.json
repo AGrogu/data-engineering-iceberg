@@ -1,0 +1,20 @@
+{
+  "rows": 229388,
+  "columns": 23,
+  "all_string": true,
+  "identifier": [
+    "lab",
+    "bronze"
+  ],
+  "location": "s3://iceberg-homework/warehouse/lab/bronze",
+  "schema": "table {\n  1: source: optional string\n  2: vacancy_id: optional string\n  3: status: optional string\n  4: snapshot_date: optional string\n  5: published_at: optional string\n  6: area: optional string\n  7: employer_id: optional string\n  8: employer_inn: optional string\n  9: employer_ogrn: optional string\n  10: employer_name: optional string\n  11: name: optional string\n  12: role: optional string\n  13: sphere: optional string\n  14: salary_from: optional string\n  15: salary_to: optional string\n  16: currency: optional string\n  17: gross: optional string\n  18: experience: optional string\n  19: schedule: optional string\n  20: employment: optional string\n  21: key_skills: optional string\n  22: description: optional string\n  23: url: optional string\n}",
+  "partition_spec": "[]",
+  "metadata_location": "s3://iceberg-homework/warehouse/lab/bronze/metadata/00001-3c9a1cb4-087d-4694-92fc-438d803aeabf.metadata.json",
+  "current_snapshot": 7920821724583696717,
+  "files": [
+    "s3://iceberg-homework/warehouse/lab/bronze/data/0477585eb1994555b2207031b85200e0.parquet",
+    "s3://iceberg-homework/warehouse/lab/bronze/data/5e8a5f3e42264c6995c8b348c43f3f6c.parquet",
+    "s3://iceberg-homework/warehouse/lab/bronze/data/b5c65a3f61c0486b9d97414c58b20d67.parquet",
+    "s3://iceberg-homework/warehouse/lab/bronze/data/f2d67cb790d94396899a98c0ea81d11c.parquet"
+  ]
+}

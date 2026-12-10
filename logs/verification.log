@@ -1,0 +1,40 @@
+ Container iceberg-homework-pipeline-run-f3d6bd1f78a3 Creating 
+ Container iceberg-homework-pipeline-run-f3d6bd1f78a3 Created 
+/usr/local/lib/python3.12/site-packages/pyiceberg/avro/decoder.py:185: UserWarning: Falling back to pure Python Avro decoder, missing Cython implementation
+  warnings.warn("Falling back to pure Python Avro decoder, missing Cython implementation")
+{
+  "local": {
+    "bronze_rows": 229388,
+    "silver_rows": 3894,
+    "gold_rows": 141151,
+    "hw3_snapshot": 1945371956050255280,
+    "current_snapshot": 5271661497183651451,
+    "sha256_hw3": "32ecc946e589d18e5fe04e58c367d06a8836733d485c00baaa62aaf23d0590ed",
+    "sha256_current": "272c8b5d2db400111a471845490c9e30ed393255933554bd9db50b8811ec5810",
+    "newly_visible_medians": {
+      "3": 686,
+      "2": 299,
+      "1": 56
+    },
+    "existing_medians_unchanged": 362,
+    "read_in_fresh_process": true
+  },
+  "s3": {
+    "bronze_rows": 229388,
+    "silver_rows": 3894,
+    "gold_rows": 141151,
+    "hw3_snapshot": 22076475778857618,
+    "current_snapshot": 4272277771380667032,
+    "sha256_hw3": "32ecc946e589d18e5fe04e58c367d06a8836733d485c00baaa62aaf23d0590ed",
+    "sha256_current": "272c8b5d2db400111a471845490c9e30ed393255933554bd9db50b8811ec5810",
+    "newly_visible_medians": {
+      "3": 686,
+      "2": 299,
+      "1": 56
+    },
+    "existing_medians_unchanged": 362,
+    "read_in_fresh_process": true,
+    "active_data_files_verified": 15
+  },
+  "local_and_s3_full_gold_equal": true
+}

@@ -1,0 +1,17 @@
+{
+  "mode": "s3",
+  "finished_at": "2026-12-10T10:19:05.330455+00:00",
+  "spark": "4.0.2",
+  "master": "local[4]",
+  "input_rows": 229388,
+  "segment_rows": 3894,
+  "silver_rows": 3894,
+  "stack_count": 141151,
+  "minimum_before": 30,
+  "minimum_after": 10,
+  "quality_checks": 7,
+  "legacy_control_mismatches": 0,
+  "newly_visible_medians": 1041,
+  "elapsed_seconds": 47.493,
+  "salary_rule": "RUR: gross=true *0.87; gross=false unchanged; unknown gross/non-RUR => net NULL; net range [10000,2000000]."
+}

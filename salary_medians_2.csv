@@ -1,0 +1,1033 @@
+skills,count,median_salary
+PostgreSQL; Python,473,175000.0
+Git; Python,445,155000.0
+Python; SQL,342,170000.0
+Docker; Python,291,180000.0
+Django Framework; Python,262,145000.0
+Linux; Python,246,150000.0
+Git; PostgreSQL,235,170000.0
+Python; Redis,227,200000.0
+Docker; PostgreSQL,194,200000.0
+PostgreSQL; SQL,186,175000.0
+Docker; Git,169,175000.0
+FastAPI; Python,164,177500.0
+Git; Linux,160,140000.0
+Git; SQL,159,175000.0
+Django; Python,153,180000.0
+Django Framework; PostgreSQL,144,147500.0
+Django Framework; Git,143,135000.0
+Git; Redis,137,200000.0
+PostgreSQL; Redis,133,200000.0
+Python; REST,131,200000.0
+Docker; SQL,124,216250.0
+Python; RabbitMQ,120,220000.0
+Python; REST API,114,175000.0
+Git; REST,109,200000.0
+Django; PostgreSQL,105,180000.0
+Django Framework; Docker,105,140000.0
+FastAPI; PostgreSQL,101,180000.0
+Flask; Python,101,160000.0
+PostgreSQL; RabbitMQ,96,250000.0
+Linux; PostgreSQL,93,150000.0
+JavaScript; Python,91,92500.0
+Django; Docker,88,210000.0
+Docker; Linux,85,180000.0
+Linux; SQL,85,150000.0
+Django Framework; SQL,83,150000.0
+Celery; Python,82,137500.0
+API; Python,81,135000.0
+Django Framework; Linux,80,137500.0
+Docker; Redis,80,160000.0
+Docker; RabbitMQ,79,250000.0
+Nginx; Python,78,200000.0
+Django; SQL,76,211250.0
+REST; Redis,75,200000.0
+Django; Git,74,190000.0
+MongoDB; Python,74,140000.0
+Python; ООП,73,150000.0
+Django Framework; Redis,72,150000.0
+MySQL; Python,70,127500.0
+PostgreSQL; REST API,70,206250.0
+FastAPI; Git,68,152500.0
+Nginx; PostgreSQL,67,230000.0
+REST API; SQL,67,250000.0
+Git; REST API,65,250000.0
+Docker; REST API,64,250000.0
+Docker; Nginx,61,230000.0
+HTML; Python,61,125000.0
+Redis; SQL,61,175000.0
+Celery; Redis,60,140000.0
+Git; RabbitMQ,60,230000.0
+Docker; FastAPI,58,167500.0
+Celery; PostgreSQL,57,150000.0
+RabbitMQ; SQL,57,250000.0
+Django; REST API,56,250000.0
+Git; ООП,56,147500.0
+FastAPI; SQL,55,150000.0
+Git; Nginx,55,250000.0
+Celery; Docker,53,175000.0
+RabbitMQ; Redis,51,200000.0
+Flask; PostgreSQL,50,150000.0
+Nginx; SQL,50,250000.0
+PostgreSQL; REST,49,150000.0
+Backend; Python,48,145000.0
+CSS; Python,48,90000.0
+Celery; Django Framework,48,175000.0
+Django; Nginx,48,250000.0
+Django; Redis,48,160000.0
+Flask; Git,48,150000.0
+Git; MySQL,48,110000.0
+MongoDB; PostgreSQL,48,150000.0
+Celery; Django,47,135000.0
+Django; Django Framework,47,140000.0
+Django; RabbitMQ,47,250000.0
+Flask; SQL,47,155000.0
+Django Framework; REST API,46,150000.0
+Python; SQLAlchemy,46,150000.0
+API; Git,45,100000.0
+Kubernetes; Python,44,212500.0
+SQL; ООП,44,175000.0
+Django Framework; FastAPI,43,150000.0
+Celery; Git,42,140000.0
+Git; JavaScript,42,73750.0
+Kubernetes; PostgreSQL,42,200000.0
+Linux; Redis,42,150000.0
+Nginx; RabbitMQ,42,250000.0
+API; PostgreSQL,41,175000.0
+Bash; Python,41,180000.0
+Git; MongoDB,41,135000.0
+Kafka; Python,39,240000.0
+PostgreSQL; SQLAlchemy,39,150000.0
+Python; Базы данных,39,125000.0
+CSS; HTML,38,98000.0
+Docker; Flask,38,167500.0
+JavaScript; PostgreSQL,38,135000.0
+JavaScript; SQL,38,125000.0
+API; Docker,37,150000.0
+Django Framework; Flask,37,150000.0
+Flask; Redis,37,150000.0
+Python; Английский язык,37,115000.0
+Django Framework; JavaScript,36,110500.0
+HTML5; Python,36,80000.0
+PostgreSQL; ООП,36,175000.0
+Python; Работа с базами данных,36,127500.0
+Django; Linux,35,140000.0
+Docker; REST,35,150000.0
+FastAPI; Redis,35,200000.0
+Django Framework; REST,34,140000.0
+NoSQL; Python,34,197500.0
+Docker; Kubernetes,33,200000.0
+FastAPI; Flask,33,150000.0
+HTML; JavaScript,33,80000.0
+Kafka; PostgreSQL,33,275000.0
+REST API; RabbitMQ,33,250000.0
+API; SQL,32,135000.0
+Backend; PostgreSQL,32,145000.0
+Django Framework; RabbitMQ,32,165000.0
+Flask; Linux,32,167500.0
+HTTP; Python,32,145000.0
+JavaScript; Linux,32,91250.0
+MySQL; PostgreSQL,32,150000.0
+Python; asyncio,32,240000.0
+Docker; MySQL,31,150000.0
+FastAPI; SQLAlchemy,31,150000.0
+Nginx; REST API,31,250000.0
+REST; SQL,31,175000.0
+CSS; JavaScript,30,72500.0
+FastAPI; Linux,30,165000.0
+Bash; Linux,29,180000.0
+Celery; SQL,29,175000.0
+Docker; JavaScript,29,125000.0
+Linux; MySQL,29,130000.0
+API; Linux,28,137500.0
+Backend; Django,28,140000.0
+Linux; REST,28,145000.0
+Nginx; Redis,28,145000.0
+Backend; Docker,27,175000.0
+Bash; Git,27,200000.0
+Django Framework; Nginx,27,150000.0
+GitHub; Python,27,100000.0
+Linux; RabbitMQ,27,200000.0
+Linux; ООП,27,140000.0
+Backend; Django Framework,26,145000.0
+Backend; Git,26,135000.0
+C++; Python,26,88750.0
+Celery; RabbitMQ,26,195000.0
+Docker; NoSQL,26,200000.0
+Linux; REST API,26,150000.0
+REST API; Redis,26,135000.0
+Backend; REST API,25,140000.0
+Backend; Redis,25,200000.0
+CI/CD; Python,25,180000.0
+Git; HTML,25,65000.0
+MySQL; Redis,25,150000.0
+MySQL; SQL,25,150000.0
+NoSQL; SQL,25,200000.0
+Python; Unit Testing,25,175000.0
+CSS; Git,24,72500.0
+CSS3; HTML5,24,80000.0
+CSS3; Python,24,80000.0
+Docker; MongoDB,24,150000.0
+Backend; SQL,23,175000.0
+Celery; Nginx,23,135000.0
+Django Framework; MySQL,23,140000.0
+Django Framework; ООП,23,140000.0
+Git; Английский язык,23,115000.0
+HTML; SQL,23,175000.0
+MS SQL; Python,23,175000.0
+API; Redis,22,165000.0
+C/C++; Python,22,150000.0
+CI/CD; PostgreSQL,22,200000.0
+Celery; Linux,22,135000.0
+Clickhouse; Python,22,300000.0
+Django Rest Framework; Python,22,120000.0
+FastAPI; MongoDB,22,150000.0
+HTML; PostgreSQL,22,152500.0
+Linux; Nginx,22,177500.0
+Python; aiohttp,22,250000.0
+API; Flask,21,120000.0
+Django; JavaScript,21,85000.0
+Docker; ООП,21,150000.0
+Elasticsearch; Python,21,250000.0
+FastAPI; REST API,21,140000.0
+FastAPI; RabbitMQ,21,240000.0
+Flask; MongoDB,21,150000.0
+Linux; MongoDB,21,120000.0
+MongoDB; Redis,21,145000.0
+MySQL; REST,21,100000.0
+PHP; Python,21,125000.0
+Python; Веб-программирование,21,150000.0
+Python; Работа в команде,21,100000.0
+API; Django Framework,20,100000.0
+Backend; Celery,20,145000.0
+Bash; SQL,20,197500.0
+Django; FastAPI,20,150000.0
+Docker; Kafka,20,245000.0
+FastAPI; Kafka,20,300000.0
+Git; NoSQL,20,172500.0
+MongoDB; SQL,20,140000.0
+PostgreSQL; Базы данных,20,132500.0
+PostgreSQL; Работа с базами данных,20,140000.0
+API; REST,19,100000.0
+Asyncio; Python,19,400000.0
+C#; Python,19,80000.0
+CI/CD; Docker,19,135000.0
+Django; Flask,19,200000.0
+Django Framework; MongoDB,19,150000.0
+JavaScript; MySQL,19,96000.0
+PostgreSQL; Unit Testing,19,175000.0
+PostgreSQL; asyncio,19,230000.0
+Redis; ООП,19,175000.0
+SQL; Базы данных,19,135000.0
+Bash; Django Framework,18,205000.0
+CSS; SQL,18,90000.0
+Celery; REST API,18,135000.0
+Django Framework; HTML,18,175000.0
+Docker; HTML,18,175000.0
+Elasticsearch; PostgreSQL,18,292500.0
+Kafka; RabbitMQ,18,292500.0
+Python; SOLID,18,197500.0
+Asyncio; PostgreSQL,17,400000.0
+Asyncio; Redis,17,400000.0
+CSS; PostgreSQL,17,175000.0
+Clickhouse; PostgreSQL,17,370000.0
+Django; HTML,17,125000.0
+Django Framework; Английский язык,17,150000.0
+Django Rest Framework; PostgreSQL,17,175000.0
+Docker-compose; Python,17,100000.0
+Elasticsearch; Redis,17,300000.0
+Git; GitHub,17,85000.0
+Git; Базы данных,17,100000.0
+HTML; REST API,17,125000.0
+Linux; Английский язык,17,125000.0
+Python; Разработка ПО,17,135000.0
+SQL; Работа с базами данных,17,125000.0
+API; Backend,16,175000.0
+API; Django,16,140000.0
+API; FastAPI,16,155000.0
+API; HTML,16,162500.0
+Celery; Flask,16,100000.0
+Django; REST,16,140000.0
+Django Framework; HTTP,16,152500.0
+Git; HTTP,16,122500.0
+Git; SQLAlchemy,16,100000.0
+Git; Unit Testing,16,175000.0
+GitHub; PostgreSQL,16,102500.0
+HTTP; PostgreSQL,16,175000.0
+HTTP; SQL,16,157500.0
+JavaScript; REST API,16,140000.0
+MS SQL; SQL,16,192500.0
+Nginx; REST,16,212500.0
+NoSQL; PostgreSQL,16,170000.0
+Python; СУБД,16,167500.0
+Redis; Unit Testing,16,175000.0
+API; Celery,15,135000.0
+API; REST API,15,150000.0
+ClickHouse; PostgreSQL,15,250000.0
+ClickHouse; Python,15,250000.0
+Django; NoSQL,15,200000.0
+Django Framework; GitHub,15,87500.0
+Django Framework; Веб-программирование,15,150000.0
+Flask; REST,15,150000.0
+Git; Работа с базами данных,15,100000.0
+Golang; Python,15,200000.0
+HTML; Redis,15,175000.0
+Java; Python,15,130000.0
+Kafka; Redis,15,285000.0
+MySQL; PHP,15,125000.0
+Pytest; Python,15,200000.0
+Python; Qt,15,70000.0
+Python; Аналитическое мышление,15,100000.0
+REST; RabbitMQ,15,210000.0
+SQL; Веб-программирование,15,150000.0
+API; RabbitMQ,14,180000.0
+Backend; Linux,14,140000.0
+Celery; NoSQL,14,200000.0
+Celery; Английский язык,14,175000.0
+Django; Английский язык,14,200000.0
+Docker; Elasticsearch,14,157500.0
+Docker; GitHub,14,100000.0
+Docker; Базы данных,14,97500.0
+FastAPI; Kubernetes,14,227500.0
+Go; Python,14,188750.0
+HTML5; JavaScript,14,75000.0
+JavaScript; PHP,14,150000.0
+MySQL; Nginx,14,150000.0
+Python; React,14,140000.0
+Python; TCP/IP,14,200000.0
+Python; Асинхронное программирование,14,157500.0
+Backend; Flask,13,150000.0
+C++; SQL,13,105000.0
+CI/CD; Git,13,200000.0
+CSS; Django Framework,13,92500.0
+Celery; REST,13,120000.0
+Django Rest Framework; Git,13,120000.0
+Docker; Английский язык,13,125000.0
+Docker-compose; PostgreSQL,13,105000.0
+Flask; JavaScript,13,120000.0
+Flask; Nginx,13,180000.0
+Flask; REST API,13,150000.0
+Git; Kafka,13,200000.0
+GitHub; SQL,13,135000.0
+JavaScript; REST,13,125000.0
+Kubernetes; RabbitMQ,13,200000.0
+Kubernetes; Redis,13,200000.0
+MySQL; REST API,13,110000.0
+OpenCV; Python,13,150000.0
+PostgreSQL; Английский язык,13,150000.0
+Python; XML,13,130000.0
+REST; REST API,13,140000.0
+SOLID; SQL,13,200000.0
+SQL; Unit Testing,13,175000.0
+API; GitHub,12,115000.0
+API; MySQL,12,70000.0
+API; Nginx,12,117500.0
+Backend; REST,12,140000.0
+Bootstrap; Python,12,107500.0
+C++; Git,12,125000.0
+C++; Linux,12,86750.0
+Clickhouse; Redis,12,375000.0
+Django; GitHub,12,115000.0
+Django; Kubernetes,12,175000.0
+Django; MySQL,12,137500.0
+Django; ООП,12,140000.0
+Django Framework; Docker-compose,12,112500.0
+Docker; SQLAlchemy,12,150000.0
+Elasticsearch; RabbitMQ,12,377500.0
+FastAPI; REST,12,150000.0
+FastAPI; asyncio,12,225000.0
+Flask; MySQL,12,137500.0
+Git; Работа в команде,12,100000.0
+Git; СУБД,12,157500.0
+Gitlab; Python,12,135000.0
+JavaScript; Nginx,12,90500.0
+Kafka; SQL,12,230000.0
+MySQL; ООП,12,122500.0
+NoSQL; Redis,12,100000.0
+PHP; SQL,12,150000.0
+PostgreSQL; aiohttp,12,230000.0
+PostgreSQL; Работа в команде,12,100000.0
+Python; pandas,12,135000.0
+Python; Обучение и развитие,12,112500.0
+Python; Оптимизация кода,12,72500.0
+REST API; Веб-программирование,12,155000.0
+aiohttp; asyncio,12,265000.0
+API; Базы данных,11,100000.0
+Asyncio; Bottle,11,375000.0
+Asyncio; ZeroMQ,11,375000.0
+Bash; HTTP,11,160000.0
+Bottle; PostgreSQL,11,375000.0
+Bottle; Python,11,375000.0
+Bottle; Redis,11,375000.0
+Bottle; ZeroMQ,11,375000.0
+C/C++; Linux,11,87000.0
+Celery; FastAPI,11,200000.0
+Celery; HTML,11,175000.0
+DRF; Python,11,200000.0
+Django; MongoDB,11,85000.0
+Django Framework; Kafka,11,175000.0
+Docker; Pytest,11,250000.0
+Git; JSON,11,130000.0
+Git; TCP/IP,11,200000.0
+Git; asyncio,11,200000.0
+GitHub; REST API,11,140000.0
+GraphQL; Python,11,250000.0
+HTML; Linux,11,85000.0
+HTML; MySQL,11,80000.0
+HTTP; Linux,11,92500.0
+IPTables; Linux,11,250000.0
+IPTables; Python,11,250000.0
+JSON; Python,11,120000.0
+JavaScript; ООП,11,90000.0
+Kafka; Kubernetes,11,240000.0
+Kafka; Linux,11,175000.0
+Kubernetes; MongoDB,11,190000.0
+Linux; TCP/IP,11,200000.0
+Linux; Базы данных,11,165000.0
+ML; Python,11,200000.0
+MS SQL; PostgreSQL,11,160000.0
+NoSQL; Английский язык,11,200000.0
+Numpy; Python,11,180000.0
+Pandas; Python,11,200000.0
+PostgreSQL; ZeroMQ,11,375000.0
+Python; ZeroMQ,11,375000.0
+Python; Анализ данных,11,72500.0
+Python; Удаленная работа,11,90000.0
+REST API; SOLID,11,175000.0
+Redis; ZeroMQ,11,375000.0
+SQL; Английский язык,11,125000.0
+AI; Python,10,145000.0
+API; CSS,10,125000.0
+Atlassian Jira; Python,10,177500.0
+Big Data; Python,10,200000.0
+CSS; Django,10,125000.0
+Celery; Django Rest Framework,10,195000.0
+Clickhouse; Linux,10,187500.0
+Django; SOLID,10,150000.0
+Django Framework; NoSQL,10,200000.0
+Docker; Docker-compose,10,78750.0
+Docker; HTTP,10,198750.0
+Docker; MS SQL,10,155000.0
+Docker; PHP,10,137500.0
+Docker; aiohttp,10,250000.0
+Docker; Работа с базами данных,10,205000.0
+Docker-compose; FastAPI,10,107500.0
+FastAPI; SOLID,10,200000.0
+Flask; RabbitMQ,10,150000.0
+Git; Kubernetes,10,200000.0
+Git; Оптимизация кода,10,72500.0
+GraphQL; PostgreSQL,10,225000.0
+HTML; SOLID,10,150000.0
+HTTP; REST API,10,150000.0
+Java; JavaScript,10,64000.0
+JavaScript; Веб-программирование,10,78750.0
+Kafka; SQLAlchemy,10,240000.0
+Kubernetes; SQL,10,161250.0
+Linux; Работа с базами данных,10,127500.0
+Linux; СУБД,10,170000.0
+MongoDB; REST API,10,130000.0
+MongoDB; SQLAlchemy,10,150000.0
+Python; SOAP,10,87500.0
+Python; Алгоритмы и структуры данных,10,85000.0
+REST; SOAP,10,87500.0
+REST API; ООП,10,157500.0
+Redis; SOLID,10,150000.0
+Redis; SQLAlchemy,10,187500.0
+SQL; SQLAlchemy,10,150000.0
+API; MongoDB,9,100000.0
+Atlassian Jira; Git,9,180000.0
+Backend; GitHub,9,140000.0
+Backend; MySQL,9,130000.0
+Bash; REST API,9,160000.0
+Bootstrap; Django,9,125000.0
+C/C++; Docker,9,150000.0
+CSS; HTML5,9,72500.0
+CSS; Linux,9,72500.0
+CSS; MySQL,9,80000.0
+CSS; REST API,9,125000.0
+Celery; GitHub,9,108000.0
+Celery; SOLID,9,125000.0
+DRF; PostgreSQL,9,250000.0
+Django; MS SQL,9,150000.0
+Django; Базы данных,9,125000.0
+Django Framework; Kubernetes,9,150000.0
+Django Framework; SQLAlchemy,9,100000.0
+Django Rest Framework; Docker,9,135000.0
+Django Rest Framework; Linux,9,120000.0
+Django Rest Framework; SQL,9,175000.0
+Docker-compose; Redis,9,110000.0
+Elasticsearch; FastAPI,9,420000.0
+FastAPI; JavaScript,9,100000.0
+FastAPI; NoSQL,9,195000.0
+FastAPI; Numpy,9,180000.0
+FastAPI; СУБД,9,175000.0
+Git; HTML5,9,72500.0
+Git; Scrum,9,250000.0
+Git; Анализ данных,9,72500.0
+Git; Разработка ПО,9,135000.0
+GitHub; Linux,9,70000.0
+GitHub; Redis,9,108000.0
+JavaScript; Kubernetes,9,150000.0
+Kubernetes; MySQL,9,150000.0
+MongoDB; NoSQL,9,100000.0
+MongoDB; REST,9,150000.0
+MongoDB; RabbitMQ,9,190000.0
+Node.js; Python,9,75000.0
+PHP; PostgreSQL,9,130000.0
+PostgreSQL; Pytest,9,250000.0
+PostgreSQL; Scrum,9,250000.0
+PostgreSQL; Асинхронное программирование,9,180000.0
+PostgreSQL; СУБД,9,175000.0
+Python; Алгоритмы,9,72500.0
+REST; ООП,9,140000.0
+Redis; Английский язык,9,115000.0
+SQL; XML,9,210000.0
+Unit Testing; ООП,9,175000.0
+AIOHTTP; FastAPI,8,420000.0
+AIOHTTP; PostgreSQL,8,420000.0
+AIOHTTP; Python,8,420000.0
+API; Разработка ПО,8,92500.0
+Asyncio; Clickhouse,8,387500.0
+Asyncio; FastAPI,8,420000.0
+Backend; RabbitMQ,8,250000.0
+Bash; Flask,8,200000.0
+Bash; PostgreSQL,8,215000.0
+Bash; Веб-программирование,8,155000.0
+Bottle; Clickhouse,8,387500.0
+C#; Docker,8,155000.0
+C#; JavaScript,8,150000.0
+C#; PHP,8,150000.0
+C++; Qt,8,80000.0
+C/C++; SQL,8,150000.0
+CI/CD; Linux,8,212500.0
+CSS; Docker,8,88000.0
+Celery; Elasticsearch,8,157500.0
+Clickhouse; Git,8,187500.0
+Clickhouse; ZeroMQ,8,387500.0
+Django; Elasticsearch,8,157500.0
+Django; asyncio,8,390000.0
+Django Framework; Паттерны проектирования,8,185000.0
+Django Framework; Работа в команде,8,100000.0
+Docker; Go,8,215000.0
+Docker; IPTables,8,250000.0
+Docker; SOLID,8,217500.0
+Docker-compose; Git,8,50000.0
+ETL; Python,8,200000.0
+Elasticsearch; Git,8,157500.0
+FastApi; Python,8,175000.0
+Flask; HTML,8,67500.0
+Flask; SQLAlchemy,8,142500.0
+Flask; asyncio,8,187500.0
+Git; Go,8,182500.0
+Git; MS SQL,8,125000.0
+Git; PHP,8,100000.0
+Git; Pandas,8,190000.0
+Git; Qt,8,72500.0
+Git; SOAP,8,72500.0
+Git; Паттерны проектирования,8,185000.0
+GitHub; Nginx,8,91250.0
+GitHub; REST,8,77500.0
+HTML; REST,8,75000.0
+HTML; Базы данных,8,82500.0
+HTTP; REST,8,233750.0
+HTTP; Веб-программирование,8,155000.0
+JavaScript; Node.js,8,73750.0
+JavaScript; jQuery,8,70000.0
+Kafka; NoSQL,8,215000.0
+Kafka; REST API,8,250000.0
+Linux; Аналитическое мышление,8,72500.0
+Linux; Паттерны проектирования,8,185000.0
+Machine Learning; Python,8,162500.0
+NLP; Python,8,200000.0
+NoSQL; RabbitMQ,8,200000.0
+PostgreSQL; React,8,170000.0
+Python; Unix,8,60000.0
+Python; Паттерны проектирования,8,185000.0
+RabbitMQ; asyncio,8,390000.0
+RabbitMQ; Базы данных,8,135000.0
+SQL; aiohttp,8,250000.0
+SQL; Разработка ПО,8,162500.0
+Базы данных; Работа с базами данных,8,119000.0
+AI; ML,7,115000.0
+API; HTTP,7,175000.0
+API; JavaScript,7,60000.0
+API; PHP,7,100000.0
+API; Английский язык,7,100000.0
+Backend; FastAPI,7,135000.0
+Backend; Работа с базами данных,7,275000.0
+Bash; Redis,7,200000.0
+Big Data; Docker,7,200000.0
+Big Data; MongoDB,7,200000.0
+Bootstrap; CSS,7,125000.0
+Bootstrap; Celery,7,125000.0
+Bootstrap; HTML,7,125000.0
+C#; C++,7,60000.0
+C#; C/C++,7,150000.0
+C#; MySQL,7,150000.0
+C++; ООП,7,220000.0
+CI/CD; RabbitMQ,7,200000.0
+CI/CD; Redis,7,150000.0
+CI/CD; SQL,7,135000.0
+CSS; Redis,7,125000.0
+CSS; SOLID,7,125000.0
+Celery; MongoDB,7,100000.0
+Celery; MySQL,7,125000.0
+Celery; ООП,7,150000.0
+ClickHouse; FastAPI,7,220000.0
+ClickHouse; Git,7,165000.0
+ClickHouse; Kafka,7,200000.0
+DevOps; Python,7,150000.0
+Django; Django Rest Framework,7,200000.0
+Django; aiohttp,7,380000.0
+Django; Паттерны проектирования,7,200000.0
+Django; Работа с базами данных,7,215000.0
+Django Framework; Django Rest Framework,7,120000.0
+Django Framework; Elasticsearch,7,200000.0
+Django Framework; SOLID,7,200000.0
+Django Framework; Unit Testing,7,195000.0
+Django Framework; XML,7,210000.0
+Django Framework; Базы данных,7,95000.0
+Django Framework; СУБД,7,175000.0
+Docker; Gitlab,7,135000.0
+Docker; GraphQL,7,250000.0
+Docker; Jenkins,7,150000.0
+Docker; asyncio,7,150000.0
+Docker; Работа в команде,7,100000.0
+Docker; Удаленная работа,7,90000.0
+Docker-compose; Linux,7,125000.0
+Docker-compose; MongoDB,7,100000.0
+Elasticsearch; Kafka,7,420000.0
+Elasticsearch; REST API,7,110000.0
+FastAPI; MySQL,7,80000.0
+FastAPI; Pandas,7,200000.0
+FastAPI; React,7,120000.0
+FastAPI; Микросервисная архитектура,7,110000.0
+FastAPI; ООП,7,140000.0
+FastAPI; Работа с базами данных,7,80000.0
+FastApi; PostgreSQL,7,175000.0
+FastApi; SQLAlchemy,7,175000.0
+Flask; NoSQL,7,100000.0
+Flask; Работа с базами данных,7,275000.0
+Git; Golang,7,200000.0
+Git; IPTables,7,225000.0
+Git; Numpy,7,180000.0
+Git; Pytest,7,220000.0
+Git; Python3,7,225000.0
+Git; Selenium IDE,7,90000.0
+Git; Алгоритмы,7,72500.0
+Git; Аналитическое мышление,7,72500.0
+Git; Асинхронное программирование,7,150000.0
+Git; Обучение и развитие,7,60000.0
+GitHub; JavaScript,7,67500.0
+Golang; PostgreSQL,7,125000.0
+GraphQL; RabbitMQ,7,250000.0
+GraphQL; Redis,7,250000.0
+HTML; HTTP,7,175000.0
+HTML; PHP,7,125000.0
+HTML; ООП,7,70000.0
+HTML; Разработка ПО,7,100000.0
+HTML5; Linux,7,72500.0
+HTML5; MySQL,7,150000.0
+HTML5; SQL,7,150000.0
+IPTables; SQL,7,250000.0
+IPTables; TCP/IP,7,225000.0
+JSON; REST,7,150000.0
+JSON; SQL,7,130000.0
+JavaScript; Алгоритмы,7,72500.0
+Kubernetes; MS SQL,7,160000.0
+Kubernetes; Nginx,7,150000.0
+Kubernetes; REST,7,162500.0
+Linux; NoSQL,7,200000.0
+Linux; Qt,7,80000.0
+Linux; SQLAlchemy,7,155000.0
+Linux; k8s,7,250000.0
+Linux; Оптимизация кода,7,75000.0
+Linux; Разработка ПО,7,125000.0
+MongoDB; asyncio,7,150000.0
+MongoDB; Английский язык,7,90000.0
+MySQL; RabbitMQ,7,175000.0
+MySQL; SOAP,7,60000.0
+Numpy; PostgreSQL,7,180000.0
+ORM; Python,7,300000.0
+PostgreSQL; WebSocket,7,110000.0
+PostgreSQL; gRPC,7,110000.0
+PostgreSQL; Анализ данных,7,60000.0
+PyTorch; Python,7,130000.0
+Python; Scrum,7,250000.0
+Python; Web Application Development,7,162500.0
+Python; docker,7,250000.0
+Python; jQuery,7,70000.0
+Python; k8s,7,250000.0
+Python; Машинное обучение,7,130000.0
+Python; Нейронные сети,7,150000.0
+REST; Базы данных,7,108000.0
+REST API; Работа с базами данных,7,200000.0
+Redis; Работа с базами данных,7,275000.0
+SQL; TCP/IP,7,200000.0
+SQL; Алгоритмы и структуры данных,7,80000.0
+Английский язык; ООП,7,125000.0
+Базы данных; Разработка ПО,7,100000.0
+AIOHTTP; Asyncio,6,420000.0
+AIOHTTP; Cassandra,6,420000.0
+AIOHTTP; Elasticsearch,6,420000.0
+AIOHTTP; Kafka,6,420000.0
+AIOHTTP; RabbitMQ,6,420000.0
+AIOHTTP; Redis,6,420000.0
+API; SQLAlchemy,6,175000.0
+API; Web Application Development,6,150000.0
+API; ООП,6,75000.0
+API; Работа с базами данных,6,180000.0
+AWS; Python,6,212500.0
+AioHTTP; Django Framework,6,170000.0
+AioHTTP; FastAPI,6,170000.0
+AioHTTP; Git,6,170000.0
+AioHTTP; Kafka,6,170000.0
+AioHTTP; Linux,6,170000.0
+AioHTTP; PostgreSQL,6,170000.0
+AioHTTP; Python,6,170000.0
+AioHTTP; СУБД,6,170000.0
+Aiogram; PostgreSQL,6,225000.0
+Ajax; JavaScript,6,88000.0
+Alembic; Redis,6,200000.0
+Alembic; Socketio,6,200000.0
+Asyncio; Cassandra,6,420000.0
+Asyncio; Elasticsearch,6,420000.0
+Asyncio; Kafka,6,420000.0
+Asyncio; RabbitMQ,6,420000.0
+Backend; HTML,6,225000.0
+Backend; JavaScript,6,140000.0
+Backend; Nginx,6,96250.0
+Backend; Unit Testing,6,167500.0
+Backend; Английский язык,6,215000.0
+Backend; ООП,6,185000.0
+Bash; Docker,6,236250.0
+Bash; Nginx,6,177500.0
+Bash; REST,6,200000.0
+Bootstrap; Django Framework,6,75000.0
+Bootstrap; JavaScript,6,72500.0
+Bootstrap; Redis,6,125000.0
+C#; Linux,6,70000.0
+C#; PostgreSQL,6,150000.0
+C#; Qt,6,65000.0
+C++; PostgreSQL,6,265000.0
+C/C++; JavaScript,6,150000.0
+CI/CD; Django Framework,6,132500.0
+CI/CD; FastAPI,6,155000.0
+CI/CD; NoSQL,6,85000.0
+CSS; Celery,6,125000.0
+CSS; HTTP,6,175000.0
+CSS; REST,6,65000.0
+CSS; Алгоритмы,6,72500.0
+Cassandra; Elasticsearch,6,420000.0
+Cassandra; FastAPI,6,420000.0
+Cassandra; Kafka,6,420000.0
+Cassandra; PostgreSQL,6,420000.0
+Cassandra; Python,6,420000.0
+Cassandra; RabbitMQ,6,420000.0
+Cassandra; Redis,6,420000.0
+Celery; Gitlab,6,135000.0
+Celery; GraphQL,6,165000.0
+Celery; Базы данных,6,101500.0
+ClickHouse; Linux,6,152500.0
+ClickHouse; Redis,6,300000.0
+DRF; Django Framework,6,187500.0
+DevOps; Redis,6,175000.0
+Django; HTML5,6,150000.0
+Django Framework; GraphQL,6,250000.0
+Django Framework; Jenkins,6,150000.0
+Django Framework; Scrum,6,200000.0
+Django Framework; TCP/IP,6,200000.0
+Django Rest Framework; REST API,6,95000.0
+Docker; ORM,6,192500.0
+Docker; React,6,140000.0
+Docker; TCP/IP,6,200000.0
+Docker; Unit Testing,6,167500.0
+FastAPI; Golang,6,130000.0
+FastAPI; Pytest,6,200000.0
+FastAPI; Scrum,6,172500.0
+FastAPI; pandas,6,135000.0
+Flask; Kubernetes,6,212500.0
+Flask; ООП,6,122500.0
+Flask Framework; Git,6,140000.0
+Flask Framework; Python,6,140000.0
+Git; Jenkins,6,150000.0
+Git; Unix,6,60000.0
+Git; XML,6,122500.0
+Git; pandas,6,122500.0
+Git; Веб-программирование,6,63750.0
+Git; Математическое программирование,6,73750.0
+GitHub; Базы данных,6,121500.0
+GitHub; Веб-программирование,6,108750.0
+Gitlab; PostgreSQL,6,135000.0
+Gitlab; Redis,6,135000.0
+Go; REST,6,188750.0
+Go; Redis,6,245000.0
+Golang; Linux,6,221250.0
+Golang; SQL,6,242500.0
+HTML; RabbitMQ,6,250000.0
+HTTP; SQLAlchemy,6,175000.0
+JSON; Linux,6,130000.0
+JSON; XML,6,122500.0
+JavaScript; MS SQL,6,155000.0
+JavaScript; React,6,171250.0
+JavaScript; Redis,6,50000.0
+JavaScript; TypeScript,6,181250.0
+JavaScript; Разработка ПО,6,132500.0
+Jenkins; Python,6,175000.0
+Kafka; СУБД,6,170000.0
+Linux; MS SQL,6,125000.0
+Linux; Node.js,6,73750.0
+Linux; aiohttp,6,250000.0
+Linux; asyncio,6,340000.0
+Linux; Асинхронное программирование,6,267500.0
+Linux; Веб-программирование,6,78750.0
+MS SQL; Nginx,6,150000.0
+MongoDB; MySQL,6,97500.0
+MySQL; Qt,6,60000.0
+MySQL; Unix,6,60000.0
+MySQL; Английский язык,6,80000.0
+ORM; PostgreSQL,6,200000.0
+PHP; REST,6,115000.0
+Pandas; PostgreSQL,6,210000.0
+PostgreSQL; Selenium IDE,6,75000.0
+PostgreSQL; pandas,6,110000.0
+PostgreSQL; Микросервисная архитектура,6,125000.0
+PostgreSQL; Обучение и развитие,6,60000.0
+PostgreSQL; Удаленная работа,6,200000.0
+PyQt; Python,6,70000.0
+Pytest; SQL,6,200000.0
+Python; Selenium IDE,6,75000.0
+Python; Swagger,6,93750.0
+Python; TypeScript,6,181250.0
+Python; Ubuntu,6,150000.0
+Python; fastapi,6,150000.0
+Python; gRPC,6,100000.0
+Python; Математическая статистика,6,162500.0
+Python; Математическое программирование,6,73750.0
+Python; Работа с большим объемом информации,6,100000.0
+Qt; REST,6,60000.0
+Qt; SOAP,6,60000.0
+Qt; Unix,6,60000.0
+REST; Unix,6,60000.0
+REST; Работа с базами данных,6,212500.0
+REST; Разработка ПО,6,125000.0
+REST API; SQLAlchemy,6,110000.0
+REST API; Базы данных,6,150000.0
+RabbitMQ; aiohttp,6,415000.0
+Redis; Socketio,6,200000.0
+Redis; Микросервисная архитектура,6,125000.0
+SOAP; Unix,6,60000.0
+Базы данных; ООП,6,170000.0
+Веб-программирование; Разработка ПО,6,120000.0
+API; Bash,5,85000.0
+API; Go,5,215000.0
+API; JSON,5,100000.0
+API; NoSQL,5,100000.0
+Aiogram; Python,5,212500.0
+Aiogram; Telethon,5,225000.0
+Aiohttp; Python,5,250000.0
+Ajax; MySQL,5,96000.0
+Apache Kafka; PostgreSQL,5,150000.0
+Apache Kafka; Python,5,150000.0
+Atlassian Jira; Flask,5,180000.0
+Atlassian Jira; Linux,5,200000.0
+Atlassian Jira; PostgreSQL,5,175000.0
+Atlassian Jira; SQL,5,180000.0
+Backend; Kafka,5,200000.0
+Backend; MongoDB,5,80000.0
+Backend; Базы данных,5,125000.0
+Bash; FastAPI,5,200000.0
+Bash; MySQL,5,240000.0
+Bash; Алгоритмы,5,72500.0
+Bash; Оптимизация кода,5,72500.0
+Bootstrap; REST API,5,125000.0
+Bootstrap; SOLID,5,125000.0
+C#; HTML5,5,150000.0
+C#; Kubernetes,5,150000.0
+C#; PyQt,5,60000.0
+C#; PySide,5,60000.0
+C#; SQL,5,150000.0
+C++; PyQt,5,60000.0
+C++; PySide,5,60000.0
+C/C++; Django,5,150000.0
+C/C++; Git,5,87000.0
+C/C++; PHP,5,150000.0
+C/C++; golang,5,150000.0
+C/C++; Английский язык,5,120000.0
+CSS; FastAPI,5,35000.0
+CSS; Flask,5,50000.0
+CSS; Аналитическое мышление,5,72500.0
+CSS; ООП,5,70000.0
+CSS; Разработка ПО,5,100000.0
+Celery; DevOps,5,125000.0
+Celery; JavaScript,5,60000.0
+Celery; Kubernetes,5,190000.0
+Celery; Работа с базами данных,5,210000.0
+ClickHouse; Django Framework,5,165000.0
+Clickhouse; Docker,5,200000.0
+Clickhouse; Kafka,5,200000.0
+Clickhouse; REST API,5,275000.0
+Clickhouse; SQL,5,200000.0
+Computer Vision; Python,5,137930.0
+DevOps; Docker,5,125000.0
+Django; PHP,5,150000.0
+Django; TCP/IP,5,200000.0
+Django; Unit Testing,5,200000.0
+Django; Веб-программирование,5,67500.0
+Django Framework; MS SQL,5,210000.0
+Django Framework; Vue.js,5,180000.0
+Django Framework; amoCRM,5,120000.0
+Django Framework; Аналитическое мышление,5,115000.0
+Django Rest Framework; MongoDB,5,175000.0
+Django Rest Framework; RabbitMQ,5,190000.0
+Docker; Golang,5,242500.0
+Docker; HTML5,5,150000.0
+Docker; Java,5,250000.0
+Docker; Laravel,5,150000.0
+Docker; Scrum,5,150000.0
+Docker; Ubuntu,5,150000.0
+Docker; WebSocket,5,180000.0
+Docker; Yandex Cloud,5,150000.0
+Docker; backend,5,150000.0
+Docker; golang,5,150000.0
+Docker; k8s,5,200000.0
+Docker; Асинхронное программирование,5,285000.0
+Docker-compose; MySQL,5,45000.0
+Docker-compose; REST API,5,110000.0
+Docker-compose; SQL,5,50000.0
+Docker-compose; SQLAlchemy,5,110000.0
+Docker-compose; Микросервисная архитектура,5,110000.0
+ELK; PostgreSQL,5,110000.0
+ELK; Redis,5,110000.0
+Elasticsearch; Linux,5,200000.0
+Elasticsearch; MongoDB,5,110000.0
+Elasticsearch; Английский язык,5,200000.0
+FastAPI; HTML,5,35000.0
+"FastAPI; Kafka, RabbitMQ",5,200000.0
+FastAPI; Nginx,5,200000.0
+FastAPI; OpenCV,5,140000.0
+FastAPI; Unit Testing,5,140000.0
+FastAPI; WebSocket,5,110000.0
+FastAPI; aiohttp,5,230000.0
+FastAPI; gRPC,5,110000.0
+FastAPI; Английский язык,5,200000.0
+FastAPI; Асинхронное программирование,5,180000.0
+Flask; MS SQL,5,275000.0
+Flask; SOLID,5,195000.0
+Flask; Английский язык,5,100000.0
+Git; Gitlab,5,165000.0
+Git; Node.js,5,72500.0
+Git; ORM,5,85000.0
+Git; React,5,100000.0
+Git; Web Application Development,5,100000.0
+Git; python3,5,130000.0
+Git; Удаленная работа,5,150000.0
+Gitlab; Linux,5,135000.0
+Go; Linux,5,162500.0
+Go; RabbitMQ,5,215000.0
+Go; SQL,5,115000.0
+Golang; WebSocket,5,110000.0
+HTML; Java,5,65000.0
+HTML; Nginx,5,80000.0
+HTML; SQLAlchemy,5,175000.0
+HTML; Работа в команде,5,75000.0
+HTML5; PHP,5,150000.0
+HTML5; PostgreSQL,5,150000.0
+HTTP; JavaScript,5,100000.0
+HTTP; RabbitMQ,5,150000.0
+JS; Python,5,70000.0
+JSON API; Python,5,90000.0
+Java; PHP,5,65000.0
+Java; PostgreSQL,5,130000.0
+Java; SQL,5,162500.0
+JavaScript; RabbitMQ,5,150000.0
+JavaScript; golang,5,150000.0
+JavaScript; Аналитическое мышление,5,72500.0
+JavaScript; Работа в команде,5,65000.0
+Jenkins; Linux,5,175000.0
+Jenkins; MySQL,5,150000.0
+Jenkins; REST,5,150000.0
+Jenkins; Redis,5,150000.0
+Kafka; MongoDB,5,275000.0
+Kafka; NLP,5,300000.0
+Kafka; REST,5,250000.0
+Kubernetes; NLP,5,300000.0
+Kubernetes; PHP,5,150000.0
+Kubernetes; SQLAlchemy,5,300000.0
+Kubernetes; aiohttp,5,275000.0
+Kubernetes; asyncio,5,280000.0
+Laravel; PHP,5,150000.0
+Laravel; Python,5,150000.0
+Linux; PHP,5,130000.0
+Linux; PyQt,5,60000.0
+Linux; PySide,5,60000.0
+Linux; Алгоритмы,5,72500.0
+Linux; Алгоритмы и структуры данных,5,50000.0
+Linux; Анализ данных,5,72500.0
+Linux; Работа в команде,5,180000.0
+MS SQL; MySQL,5,150000.0
+MS SQL; XML,5,210000.0
+MS SQL; backend,5,150000.0
+MS SQL; Работа с базами данных,5,130000.0
+Machine Learning; Машинное обучение,5,150000.0
+MySQL; Yandex Cloud,5,150000.0
+MySQL; Оптимизация кода,5,45000.0
+MySQL; Работа с базами данных,5,80000.0
+NLP; PostgreSQL,5,300000.0
+Nginx; Yandex Cloud,5,150000.0
+NoSQL; REST API,5,200000.0
+NoSQL; SOLID,5,200000.0
+Numpy; pandas,5,180000.0
+ORM; REST API,5,300000.0
+Pandas; asyncio,5,220000.0
+PostgreSQL; Python3,5,225000.0
+PostgreSQL; Telethon,5,225000.0
+PostgreSQL; Оптимизация кода,5,45000.0
+PostgreSQL; Разработка ПО,5,175000.0
+Postman; Python,5,100000.0
+PyQt; PySide,5,60000.0
+PyQt; Qt,5,60000.0
+PySide; Python,5,60000.0
+PySide; Qt,5,60000.0
+Pydantic; Python,5,100000.0
+Pytest; RabbitMQ,5,250000.0
+Python; Redux,5,220000.0
+Python; Telegram,5,100000.0
+Python; Vue.js,5,180000.0
+Python; VueJS,5,87500.0
+Python; WebSocket,5,180000.0
+Python; WebSockets,5,135000.0
+Python; Yandex Cloud,5,150000.0
+Python; amoCRM,5,120000.0
+Python; backend,5,150000.0
+Python; golang,5,150000.0
+Python; js,5,175000.0
+Python; libvirt,5,300000.0
+Python; python3,5,130000.0
+Python; Администрирование серверов Linux,5,108000.0
+Python; Грамотная речь,5,240000.0
+Python; Математическое моделирование,5,80000.0
+Python; Микросервисная архитектура,5,140000.0
+Python; ОПП,5,130000.0
+REST; Асинхронное программирование,5,250000.0
+REST API; Асинхронное программирование,5,180000.0
+REST API; Разработка ПО,5,150000.0
+REST API; СУБД,5,175000.0
+RabbitMQ; SQLAlchemy,5,140000.0
+RabbitMQ; Асинхронное программирование,5,250000.0
+RabbitMQ; ООП,5,220000.0
+React; Redux,5,220000.0
+Redis; gRPC,5,110000.0
+Redis; Базы данных,5,100000.0
+Redis; Работа в команде,5,100000.0
+SQL; pandas,5,110000.0
+SQL; python3,5,130000.0
+SQL; Алгоритмы,5,100000.0
+SQL; Аналитическое мышление,5,120000.0
+SQL; ОПП,5,130000.0
+SQL; Оптимизация кода,5,195000.0
+SQLAlchemy; Работа с базами данных,5,60000.0
+Selenium IDE; Работа с базами данных,5,60000.0
+Анализ данных; Аналитическое мышление,5,72500.0
+ООП; Работа с базами данных,5,350000.0
+Обучение и развитие; Работа с базами данных,5,60000.0

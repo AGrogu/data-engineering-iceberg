@@ -1,0 +1,77 @@
+[
+  {
+    "table": "bronze",
+    "file": "s3://iceberg-homework/warehouse/lab/bronze/data/0477585eb1994555b2207031b85200e0.parquet",
+    "size": 96151979
+  },
+  {
+    "table": "bronze",
+    "file": "s3://iceberg-homework/warehouse/lab/bronze/data/5e8a5f3e42264c6995c8b348c43f3f6c.parquet",
+    "size": 96275739
+  },
+  {
+    "table": "bronze",
+    "file": "s3://iceberg-homework/warehouse/lab/bronze/data/b5c65a3f61c0486b9d97414c58b20d67.parquet",
+    "size": 96512026
+  },
+  {
+    "table": "bronze",
+    "file": "s3://iceberg-homework/warehouse/lab/bronze/data/f2d67cb790d94396899a98c0ea81d11c.parquet",
+    "size": 96266562
+  },
+  {
+    "table": "silver",
+    "file": "s3://iceberg-homework/warehouse/lab/silver/data/d573d935f0034d708f891a736e29817c.parquet",
+    "size": 390615
+  },
+  {
+    "table": "silver",
+    "file": "s3://iceberg-homework/warehouse/lab/silver/data/2d264159086747af927e065301b6630c.parquet",
+    "size": 299876
+  },
+  {
+    "table": "silver",
+    "file": "s3://iceberg-homework/warehouse/lab/silver/data/7ca002fe71a246e4b6cc88cbe7d4913e.parquet",
+    "size": 708190
+  },
+  {
+    "table": "silver",
+    "file": "s3://iceberg-homework/warehouse/lab/silver/data/3b7ae9b4329b48adb5da584fda16641c.parquet",
+    "size": 979147
+  },
+  {
+    "table": "silver",
+    "file": "s3://iceberg-homework/warehouse/lab/silver/data/bfc34cf7bf6c4b4097460ccbb1199aa6.parquet",
+    "size": 313077
+  },
+  {
+    "table": "silver",
+    "file": "s3://iceberg-homework/warehouse/lab/silver/data/1da225bed5d94f6b83c96a290a60815a.parquet",
+    "size": 411083
+  },
+  {
+    "table": "silver",
+    "file": "s3://iceberg-homework/warehouse/lab/silver/data/e75c2192393c4c3ab5dc8468bb3a0b74.parquet",
+    "size": 267960
+  },
+  {
+    "table": "silver",
+    "file": "s3://iceberg-homework/warehouse/lab/silver/data/c08bb204ffe847f4abb06b819fbf8bcd.parquet",
+    "size": 694194
+  },
+  {
+    "table": "silver",
+    "file": "s3://iceberg-homework/warehouse/lab/silver/data/472a4459823a40cfafc4b11d345bb882.parquet",
+    "size": 1369952
+  },
+  {
+    "table": "silver",
+    "file": "s3://iceberg-homework/warehouse/lab/silver/data/0adea798780a4019a269c3e85ab4f696.parquet",
+    "size": 1011257
+  },
+  {
+    "table": "gold",
+    "file": "s3://iceberg-homework/warehouse/lab/gold/data/00000-0-7053c6ab-7185-4b81-8c51-d1397337518d.parquet",
+    "size": 677590
+  }
+]

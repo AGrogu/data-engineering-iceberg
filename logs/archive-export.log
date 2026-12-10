@@ -1,0 +1,8 @@
+ Container iceberg-homework-pipeline-run-ad43d4c63f9a Creating 
+ Container iceberg-homework-pipeline-run-ad43d4c63f9a Created 
+{
+  "archive": "/export/tables-silver-gold.zip",
+  "objects": 27,
+  "data_bytes": 7848994,
+  "archive_bytes": 7106036
+}

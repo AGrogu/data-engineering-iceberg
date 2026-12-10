@@ -1,0 +1,14 @@
+{
+  "salary_range": [
+    {
+      "vacancy_id": "92362909",
+      "name": "Python разработчик (Middle)",
+      "published_at": "2024-01-29",
+      "salary_from": "140",
+      "salary_to": null,
+      "currency": "RUR",
+      "gross": "false",
+      "_net_pre": 140.0
+    }
+  ]
+}

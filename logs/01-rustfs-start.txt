@@ -1,0 +1,4 @@
+ Container iceberg-homework-rustfs-1 Recreate 
+ Container iceberg-homework-rustfs-1 Recreated 
+ Container iceberg-homework-rustfs-1 Starting 
+ Container iceberg-homework-rustfs-1 Started 

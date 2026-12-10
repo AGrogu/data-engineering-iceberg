@@ -1,0 +1,18 @@
+[
+  {
+    "name": "main",
+    "type": "BRANCH",
+    "snapshot_id": 5271661497183651451,
+    "max_reference_age_in_ms": null,
+    "min_snapshots_to_keep": null,
+    "max_snapshot_age_in_ms": null
+  },
+  {
+    "name": "hw3",
+    "type": "TAG",
+    "snapshot_id": 1945371956050255280,
+    "max_reference_age_in_ms": null,
+    "min_snapshots_to_keep": null,
+    "max_snapshot_age_in_ms": null
+  }
+]

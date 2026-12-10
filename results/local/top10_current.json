@@ -1,0 +1,338 @@
+{
+  "1": [
+    {
+      "stack_size": 1,
+      "skills": [
+        "Python"
+      ],
+      "vacancy_count": 2857,
+      "salary_count": 1047,
+      "median_salary_net": 150000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "PostgreSQL"
+      ],
+      "vacancy_count": 1347,
+      "salary_count": 495,
+      "median_salary_net": 170000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "Git"
+      ],
+      "vacancy_count": 943,
+      "salary_count": 461,
+      "median_salary_net": 150000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "SQL"
+      ],
+      "vacancy_count": 792,
+      "salary_count": 351,
+      "median_salary_net": 152250.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "Docker"
+      ],
+      "vacancy_count": 821,
+      "salary_count": 301,
+      "median_salary_net": 174000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "Django Framework"
+      ],
+      "vacancy_count": 743,
+      "salary_count": 270,
+      "median_salary_net": 140000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "Linux"
+      ],
+      "vacancy_count": 689,
+      "salary_count": 252,
+      "median_salary_net": 140000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "Redis"
+      ],
+      "vacancy_count": 485,
+      "salary_count": 245,
+      "median_salary_net": 174000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "FastAPI"
+      ],
+      "vacancy_count": 474,
+      "salary_count": 177,
+      "median_salary_net": 175000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "Django"
+      ],
+      "vacancy_count": 366,
+      "salary_count": 156,
+      "median_salary_net": 180000.0,
+      "minimum_salary_count": 10
+    }
+  ],
+  "2": [
+    {
+      "stack_size": 2,
+      "skills": [
+        "PostgreSQL",
+        "Python"
+      ],
+      "vacancy_count": 1306,
+      "salary_count": 473,
+      "median_salary_net": 170000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "Git",
+        "Python"
+      ],
+      "vacancy_count": 905,
+      "salary_count": 444,
+      "median_salary_net": 150000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "Python",
+        "SQL"
+      ],
+      "vacancy_count": 775,
+      "salary_count": 342,
+      "median_salary_net": 152250.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "Docker",
+        "Python"
+      ],
+      "vacancy_count": 779,
+      "salary_count": 291,
+      "median_salary_net": 175000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "Django Framework",
+        "Python"
+      ],
+      "vacancy_count": 722,
+      "salary_count": 262,
+      "median_salary_net": 140000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "Linux",
+        "Python"
+      ],
+      "vacancy_count": 662,
+      "salary_count": 246,
+      "median_salary_net": 140000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "Git",
+        "PostgreSQL"
+      ],
+      "vacancy_count": 494,
+      "salary_count": 235,
+      "median_salary_net": 152250.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "Python",
+        "Redis"
+      ],
+      "vacancy_count": 457,
+      "salary_count": 226,
+      "median_salary_net": 174000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "Docker",
+        "PostgreSQL"
+      ],
+      "vacancy_count": 479,
+      "salary_count": 194,
+      "median_salary_net": 180000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 2,
+      "skills": [
+        "PostgreSQL",
+        "SQL"
+      ],
+      "vacancy_count": 371,
+      "salary_count": 186,
+      "median_salary_net": 155295.0,
+      "minimum_salary_count": 10
+    }
+  ],
+  "3": [
+    {
+      "stack_size": 3,
+      "skills": [
+        "Git",
+        "PostgreSQL",
+        "Python"
+      ],
+      "vacancy_count": 475,
+      "salary_count": 223,
+      "median_salary_net": 152250.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 3,
+      "skills": [
+        "Docker",
+        "PostgreSQL",
+        "Python"
+      ],
+      "vacancy_count": 459,
+      "salary_count": 186,
+      "median_salary_net": 180000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 3,
+      "skills": [
+        "PostgreSQL",
+        "Python",
+        "SQL"
+      ],
+      "vacancy_count": 364,
+      "salary_count": 181,
+      "median_salary_net": 155295.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 3,
+      "skills": [
+        "Docker",
+        "Git",
+        "Python"
+      ],
+      "vacancy_count": 333,
+      "salary_count": 161,
+      "median_salary_net": 170000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 3,
+      "skills": [
+        "Git",
+        "Python",
+        "SQL"
+      ],
+      "vacancy_count": 299,
+      "salary_count": 156,
+      "median_salary_net": 152250.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 3,
+      "skills": [
+        "Git",
+        "Linux",
+        "Python"
+      ],
+      "vacancy_count": 344,
+      "salary_count": 154,
+      "median_salary_net": 135000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 3,
+      "skills": [
+        "Django Framework",
+        "PostgreSQL",
+        "Python"
+      ],
+      "vacancy_count": 429,
+      "salary_count": 137,
+      "median_salary_net": 140000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 3,
+      "skills": [
+        "Django Framework",
+        "Git",
+        "Python"
+      ],
+      "vacancy_count": 280,
+      "salary_count": 136,
+      "median_salary_net": 125000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 3,
+      "skills": [
+        "Git",
+        "Python",
+        "Redis"
+      ],
+      "vacancy_count": 217,
+      "salary_count": 127,
+      "median_salary_net": 174000.0,
+      "minimum_salary_count": 10
+    },
+    {
+      "stack_size": 3,
+      "skills": [
+        "Docker",
+        "Git",
+        "PostgreSQL"
+      ],
+      "vacancy_count": 225,
+      "salary_count": 123,
+      "median_salary_net": 191400.0,
+      "minimum_salary_count": 10
+    }
+  ]
+}

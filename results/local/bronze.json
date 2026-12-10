@@ -1,0 +1,20 @@
+{
+  "rows": 229388,
+  "columns": 23,
+  "all_string": true,
+  "identifier": [
+    "lab",
+    "bronze"
+  ],
+  "location": "file:///state/local-warehouse/lab/bronze",
+  "schema": "table {\n  1: source: optional string\n  2: vacancy_id: optional string\n  3: status: optional string\n  4: snapshot_date: optional string\n  5: published_at: optional string\n  6: area: optional string\n  7: employer_id: optional string\n  8: employer_inn: optional string\n  9: employer_ogrn: optional string\n  10: employer_name: optional string\n  11: name: optional string\n  12: role: optional string\n  13: sphere: optional string\n  14: salary_from: optional string\n  15: salary_to: optional string\n  16: currency: optional string\n  17: gross: optional string\n  18: experience: optional string\n  19: schedule: optional string\n  20: employment: optional string\n  21: key_skills: optional string\n  22: description: optional string\n  23: url: optional string\n}",
+  "partition_spec": "[]",
+  "metadata_location": "file:///state/local-warehouse/lab/bronze/metadata/00001-a29ef4eb-0149-47e8-99cd-0fba008a26a5.metadata.json",
+  "current_snapshot": 8351113420729337727,
+  "files": [
+    "file:///state/local-warehouse/lab/bronze/data/8a24430770bf4d3a91e5ed4d982b9db4.parquet",
+    "file:///state/local-warehouse/lab/bronze/data/353ce7e75e6443b1919b705272ed89cf.parquet",
+    "file:///state/local-warehouse/lab/bronze/data/367e79864b494b0a8d849a3299de7c6c.parquet",
+    "file:///state/local-warehouse/lab/bronze/data/04c95eda04c9441c80afe24a580f0af5.parquet"
+  ]
+}

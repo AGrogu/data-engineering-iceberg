@@ -1,0 +1,26 @@
+[
+  {
+    "table": [
+      "lab",
+      "bronze"
+    ],
+    "metadata": "s3://iceberg-homework/warehouse/lab/bronze/metadata/00001-3c9a1cb4-087d-4694-92fc-438d803aeabf.metadata.json",
+    "location": "s3://iceberg-homework/warehouse/lab/bronze"
+  },
+  {
+    "table": [
+      "lab",
+      "gold"
+    ],
+    "metadata": "s3://iceberg-homework/warehouse/lab/gold/metadata/00003-9a5a1a91-b55f-46d7-b5e2-4b377d1c52e2.metadata.json",
+    "location": "s3://iceberg-homework/warehouse/lab/gold"
+  },
+  {
+    "table": [
+      "lab",
+      "silver"
+    ],
+    "metadata": "s3://iceberg-homework/warehouse/lab/silver/metadata/00002-5832a9e3-df21-4dec-8ed1-987b3c4eea22.metadata.json",
+    "location": "s3://iceberg-homework/warehouse/lab/silver"
+  }
+]

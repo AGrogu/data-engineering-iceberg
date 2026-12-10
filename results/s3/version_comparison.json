@@ -1,0 +1,235 @@
+{
+  "hw3_snapshot": 22076475778857618,
+  "current_snapshot": 4272277771380667032,
+  "read_hw3_by_name": true,
+  "rows_old": 141151,
+  "rows_new": 141151,
+  "changed_counts": 0,
+  "lost_medians": 0,
+  "changed_existing_medians": 0,
+  "newly_visible_medians": 1041,
+  "newly_visible_by_size": [
+    {
+      "stack_size": 1,
+      "count": 56
+    },
+    {
+      "stack_size": 2,
+      "count": 299
+    },
+    {
+      "stack_size": 3,
+      "count": 686
+    }
+  ],
+  "visible_old": [
+    {
+      "stack_size": 1,
+      "count": 35
+    },
+    {
+      "stack_size": 2,
+      "count": 136
+    },
+    {
+      "stack_size": 3,
+      "count": 191
+    }
+  ],
+  "visible_new": [
+    {
+      "stack_size": 1,
+      "count": 91
+    },
+    {
+      "stack_size": 2,
+      "count": 435
+    },
+    {
+      "stack_size": 3,
+      "count": 877
+    }
+  ],
+  "examples": [
+    {
+      "stack_size": 1,
+      "skills": [
+        "C++"
+      ],
+      "salary_count": 29,
+      "median_30": null,
+      "median_10": 90000.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "GitHub"
+      ],
+      "salary_count": 27,
+      "median_30": null,
+      "median_10": 87500.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "CI/CD"
+      ],
+      "salary_count": 25,
+      "median_30": null,
+      "median_10": 174000.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "CSS3"
+      ],
+      "salary_count": 25,
+      "median_30": null,
+      "median_10": 69600.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "Django Rest Framework"
+      ],
+      "salary_count": 25,
+      "median_30": null,
+      "median_10": 120000.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "Unit Testing"
+      ],
+      "salary_count": 25,
+      "median_30": null,
+      "median_10": 165000.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "Elasticsearch"
+      ],
+      "salary_count": 24,
+      "median_30": null,
+      "median_10": 200000.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "MS SQL"
+      ],
+      "salary_count": 24,
+      "median_30": null,
+      "median_10": 167500.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "PHP"
+      ],
+      "salary_count": 23,
+      "median_30": null,
+      "median_10": 125000.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "C/C++"
+      ],
+      "salary_count": 22,
+      "median_30": null,
+      "median_10": 150000.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "Clickhouse"
+      ],
+      "salary_count": 22,
+      "median_30": null,
+      "median_10": 300000.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "aiohttp"
+      ],
+      "salary_count": 22,
+      "median_30": null,
+      "median_10": 225000.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "Работа в команде"
+      ],
+      "salary_count": 22,
+      "median_30": null,
+      "median_10": 100000.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "Веб-программирование"
+      ],
+      "salary_count": 21,
+      "median_30": null,
+      "median_10": 150000.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "Docker-compose"
+      ],
+      "salary_count": 20,
+      "median_30": null,
+      "median_10": 100675.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "SOLID"
+      ],
+      "salary_count": 20,
+      "median_30": null,
+      "median_10": 197500.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "Asyncio"
+      ],
+      "salary_count": 19,
+      "median_30": null,
+      "median_10": 400000.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "C#"
+      ],
+      "salary_count": 19,
+      "median_30": null,
+      "median_10": 80000.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "Golang"
+      ],
+      "salary_count": 18,
+      "median_30": null,
+      "median_10": 187500.0
+    },
+    {
+      "stack_size": 1,
+      "skills": [
+        "Разработка ПО"
+      ],
+      "salary_count": 18,
+      "median_30": null,
+      "median_10": 130000.0
+    }
+  ]
+}

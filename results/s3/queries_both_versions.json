@@ -1,0 +1,42 @@
+{
+  "hw3": [
+    {
+      "stack_size": 1,
+      "stacks": 1426,
+      "vacancy_occurrences": 19745,
+      "visible_medians": 35
+    },
+    {
+      "stack_size": 2,
+      "stacks": 19259,
+      "vacancy_occurrences": 81385,
+      "visible_medians": 136
+    },
+    {
+      "stack_size": 3,
+      "stacks": 120466,
+      "vacancy_occurrences": 291728,
+      "visible_medians": 191
+    }
+  ],
+  "current": [
+    {
+      "stack_size": 1,
+      "stacks": 1426,
+      "vacancy_occurrences": 19745,
+      "visible_medians": 91
+    },
+    {
+      "stack_size": 2,
+      "stacks": 19259,
+      "vacancy_occurrences": 81385,
+      "visible_medians": 435
+    },
+    {
+      "stack_size": 3,
+      "stacks": 120466,
+      "vacancy_occurrences": 291728,
+      "visible_medians": 877
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "check": "required_fields",
+    "logic": "Обязательные vacancy_id, name, role",
+    "action": "Исключить запись",
+    "violations": 0
+  },
+  {
+    "check": "publication_date",
+    "logic": "Дата распознана и не из будущего",
+    "action": "Исключить запись",
+    "violations": 0
+  },
+  {
+    "check": "salary_numeric",
+    "logic": "Заполненные границы зарплаты преобразуются в числа",
+    "action": "Оставить запись, salary_net=NULL",
+    "violations": 0
+  },
+  {
+    "check": "salary_bounds",
+    "logic": "Нижняя граница не превышает верхнюю",
+    "action": "Оставить запись, salary_net=NULL",
+    "violations": 0
+  },
+  {
+    "check": "salary_range",
+    "logic": "Известная net-зарплата RUR в диапазоне 10000–2000000",
+    "action": "Оставить запись, salary_net=NULL",
+    "violations": 1
+  },
+  {
+    "check": "skills_normalized",
+    "logic": "Навыки без пустых элементов, пробелов по краям и повторов",
+    "action": "Проверить после нормализации",
+    "violations": 0
+  },
+  {
+    "check": "gross_known",
+    "logic": "Для известной зарплаты RUR понятен gross",
+    "action": "Оставить запись, salary_net=NULL",
+    "violations": 0
+  }
+]

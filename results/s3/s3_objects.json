@@ -1,0 +1,182 @@
+{
+  "bucket": "iceberg-homework",
+  "count": 35,
+  "total_bytes": 393071574,
+  "objects": [
+    {
+      "key": "warehouse/lab/bronze/data/0477585eb1994555b2207031b85200e0.parquet",
+      "size": 96151979,
+      "etag": "\"ba5a58fa4b8add69c285a3d82bfa6076-12\""
+    },
+    {
+      "key": "warehouse/lab/bronze/data/5e8a5f3e42264c6995c8b348c43f3f6c.parquet",
+      "size": 96275739,
+      "etag": "\"f01a3738323552764454f1fbfa4bee0a-12\""
+    },
+    {
+      "key": "warehouse/lab/bronze/data/b5c65a3f61c0486b9d97414c58b20d67.parquet",
+      "size": 96512026,
+      "etag": "\"6042d9d3655dfce756046b66b18a17fa-12\""
+    },
+    {
+      "key": "warehouse/lab/bronze/data/f2d67cb790d94396899a98c0ea81d11c.parquet",
+      "size": 96266562,
+      "etag": "\"9abc36e15674083c88f206c6688eee1b-12\""
+    },
+    {
+      "key": "warehouse/lab/bronze/metadata/00000-527997c4-da58-4e5d-9126-e03a6de07b15.metadata.json",
+      "size": 1995,
+      "etag": "\"47252ac605163abc323dcc1da2c8aef0-1\""
+    },
+    {
+      "key": "warehouse/lab/bronze/metadata/00001-3c9a1cb4-087d-4694-92fc-438d803aeabf.metadata.json",
+      "size": 3855,
+      "etag": "\"72d7855d37687f1d040815e442b93c85-1\""
+    },
+    {
+      "key": "warehouse/lab/bronze/metadata/006585c3-48b5-43f2-b63c-e11d128e823f-m0.avro",
+      "size": 8633,
+      "etag": "\"8817d5e9faa35ea0ee43840de411a7ab-1\""
+    },
+    {
+      "key": "warehouse/lab/bronze/metadata/snap-7920821724583696717-0-006585c3-48b5-43f2-b63c-e11d128e823f.avro",
+      "size": 1791,
+      "etag": "\"f58e6b94b7a313998d795eaf1f7baaed-1\""
+    },
+    {
+      "key": "warehouse/lab/gold/data/00000-0-7053c6ab-7185-4b81-8c51-d1397337518d.parquet",
+      "size": 677590,
+      "etag": "\"d6655778682837e90f0d6f5327f977bb-1\""
+    },
+    {
+      "key": "warehouse/lab/gold/data/00000-0-e7946673-1643-443d-9032-31705258f044.parquet",
+      "size": 672177,
+      "etag": "\"5413c688fcbcc8b153cbbd9db467b95a-1\""
+    },
+    {
+      "key": "warehouse/lab/gold/metadata/00000-b4a2767e-db0f-4542-bdec-be628ce6a987.metadata.json",
+      "size": 1024,
+      "etag": "\"f18f507303147f8de861f15ccba307f5-1\""
+    },
+    {
+      "key": "warehouse/lab/gold/metadata/00001-830740d5-8211-4c8a-8c72-3140963eb21d.metadata.json",
+      "size": 1836,
+      "etag": "\"7ea47bf5c1282896b05d1b7c8da9c274-1\""
+    },
+    {
+      "key": "warehouse/lab/gold/metadata/00002-491daae0-b5c4-4fae-8f35-a8d08a950a22.metadata.json",
+      "size": 2045,
+      "etag": "\"1f7e16a78c957807e3306d209aea51e3-1\""
+    },
+    {
+      "key": "warehouse/lab/gold/metadata/00003-9a5a1a91-b55f-46d7-b5e2-4b377d1c52e2.metadata.json",
+      "size": 3419,
+      "etag": "\"142a65b962455669bd4589755cd8ca68-1\""
+    },
+    {
+      "key": "warehouse/lab/gold/metadata/2c3ad5e8-6c7b-4f59-9602-12343436c389-m0.avro",
+      "size": 4693,
+      "etag": "\"bbd27b9a5faf9c087fbe5b376f955885-1\""
+    },
+    {
+      "key": "warehouse/lab/gold/metadata/7053c6ab-7185-4b81-8c51-d1397337518d-m0.avro",
+      "size": 4690,
+      "etag": "\"8048532384637f2b4fc0d8477bac172f-1\""
+    },
+    {
+      "key": "warehouse/lab/gold/metadata/e7946673-1643-443d-9032-31705258f044-m0.avro",
+      "size": 4689,
+      "etag": "\"3ba45986fbf7482027dd484877a15173-1\""
+    },
+    {
+      "key": "warehouse/lab/gold/metadata/snap-22076475778857618-0-e7946673-1643-443d-9032-31705258f044.avro",
+      "size": 1784,
+      "etag": "\"06bd4afaa0e2453811873be71f5c1c81-1\""
+    },
+    {
+      "key": "warehouse/lab/gold/metadata/snap-4272277771380667032-0-7053c6ab-7185-4b81-8c51-d1397337518d.avro",
+      "size": 1802,
+      "etag": "\"40d919446d11c9abc5d7ade52866d056-1\""
+    },
+    {
+      "key": "warehouse/lab/gold/metadata/snap-5866961607007449188-0-2c3ad5e8-6c7b-4f59-9602-12343436c389.avro",
+      "size": 1799,
+      "etag": "\"0c84aacf4585b1b5016206aa85a53fba-1\""
+    },
+    {
+      "key": "warehouse/lab/silver/data/0adea798780a4019a269c3e85ab4f696.parquet",
+      "size": 1011257,
+      "etag": "\"21b51eacc52c48dc191ed57a59ef8cbc\""
+    },
+    {
+      "key": "warehouse/lab/silver/data/1da225bed5d94f6b83c96a290a60815a.parquet",
+      "size": 411083,
+      "etag": "\"4b8e1ecaeeb11c9946208681e6754053\""
+    },
+    {
+      "key": "warehouse/lab/silver/data/2d264159086747af927e065301b6630c.parquet",
+      "size": 299876,
+      "etag": "\"2fc8d372bb2e2ba27d4302a191d52715\""
+    },
+    {
+      "key": "warehouse/lab/silver/data/3b7ae9b4329b48adb5da584fda16641c.parquet",
+      "size": 979147,
+      "etag": "\"20c0cc17861076846ac82bbf313983d5\""
+    },
+    {
+      "key": "warehouse/lab/silver/data/472a4459823a40cfafc4b11d345bb882.parquet",
+      "size": 1369952,
+      "etag": "\"d35290cba2b1bd0bd23edd74a878ab87\""
+    },
+    {
+      "key": "warehouse/lab/silver/data/7ca002fe71a246e4b6cc88cbe7d4913e.parquet",
+      "size": 708190,
+      "etag": "\"0280bb42a5a78620306b25611f9062f3\""
+    },
+    {
+      "key": "warehouse/lab/silver/data/bfc34cf7bf6c4b4097460ccbb1199aa6.parquet",
+      "size": 313077,
+      "etag": "\"da64cb3d5ae0d92930521d43d637661d\""
+    },
+    {
+      "key": "warehouse/lab/silver/data/c08bb204ffe847f4abb06b819fbf8bcd.parquet",
+      "size": 694194,
+      "etag": "\"2847fb4ff8f5a46b470b171c1673cd31\""
+    },
+    {
+      "key": "warehouse/lab/silver/data/d573d935f0034d708f891a736e29817c.parquet",
+      "size": 390615,
+      "etag": "\"bf947f7349cf790507a3ec72466151f6\""
+    },
+    {
+      "key": "warehouse/lab/silver/data/e75c2192393c4c3ab5dc8468bb3a0b74.parquet",
+      "size": 267960,
+      "etag": "\"4ada9eb6828ca83a17afae629f97f90c\""
+    },
+    {
+      "key": "warehouse/lab/silver/metadata/00000-4110fc38-f508-4cf2-981b-29cdc7f983ae.metadata.json",
+      "size": 2386,
+      "etag": "\"5fb56e7f37342c9d098fb06562c645cd-1\""
+    },
+    {
+      "key": "warehouse/lab/silver/metadata/00001-fa46dc93-263b-419f-ae77-411eefbf8278.metadata.json",
+      "size": 2647,
+      "etag": "\"9c4852ce17c71c8665936b35d4159a6d-1\""
+    },
+    {
+      "key": "warehouse/lab/silver/metadata/00002-5832a9e3-df21-4dec-8ed1-987b3c4eea22.metadata.json",
+      "size": 4822,
+      "etag": "\"e86197b612b8178025e52b37a1e09909-1\""
+    },
+    {
+      "key": "warehouse/lab/silver/metadata/544a5b46-16af-47a5-b42e-fa1b32d4dfae-m0.avro",
+      "size": 14438,
+      "etag": "\"147714f92c1b43d837aa63bd01c7a78e-1\""
+    },
+    {
+      "key": "warehouse/lab/silver/metadata/snap-5924817279235240401-0-544a5b46-16af-47a5-b42e-fa1b32d4dfae.avro",
+      "size": 1802,
+      "etag": "\"8ab1b43aa5abb538f87ce46f3c6b9a82-1\""
+    }
+  ]
+}

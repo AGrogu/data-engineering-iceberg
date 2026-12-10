@@ -1,0 +1,137 @@
+[
+  {
+    "committed_at": "2026-12-10 10:17:25.290000",
+    "snapshot_id": 1945371956050255280,
+    "parent_id": null,
+    "operation": "append",
+    "manifest_list": "file:///state/local-warehouse/lab/gold/metadata/snap-1945371956050255280-0-1771984d-41d9-456b-ac2f-885b7651e6fd.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "672177"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "141151"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "141151"
+      ],
+      [
+        "total-files-size",
+        "672177"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-10 10:17:29.044000",
+    "snapshot_id": 6465105567869248075,
+    "parent_id": 1945371956050255280,
+    "operation": "delete",
+    "manifest_list": "file:///state/local-warehouse/lab/gold/metadata/snap-6465105567869248075-0-f5c8ec4a-a7df-4f8c-af3a-5eb82a999574.avro",
+    "summary": [
+      [
+        "removed-files-size",
+        "672177"
+      ],
+      [
+        "deleted-data-files",
+        "1"
+      ],
+      [
+        "deleted-records",
+        "141151"
+      ],
+      [
+        "total-data-files",
+        "0"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "0"
+      ],
+      [
+        "total-files-size",
+        "0"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-10 10:17:29.084000",
+    "snapshot_id": 5271661497183651451,
+    "parent_id": 6465105567869248075,
+    "operation": "append",
+    "manifest_list": "file:///state/local-warehouse/lab/gold/metadata/snap-5271661497183651451-0-5dd404ff-b5a0-4dfa-b843-97fad9936e43.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "677590"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "141151"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "141151"
+      ],
+      [
+        "total-files-size",
+        "677590"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  }
+]

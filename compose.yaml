@@ -1,0 +1,36 @@
+services:
+  rustfs:
+    image: rustfs/rustfs:1.0.1
+    command: ["/data/disk1", "/data/disk2", "/data/disk3", "/data/disk4"]
+    environment:
+      RUSTFS_ACCESS_KEY: ${RUSTFS_ACCESS_KEY}
+      RUSTFS_SECRET_KEY: ${RUSTFS_SECRET_KEY}
+      RUSTFS_VOLUMES: /data/disk1 /data/disk2 /data/disk3 /data/disk4
+      RUSTFS_STORAGE_CLASS_STANDARD: EC:2
+      RUSTFS_UNSAFE_BYPASS_DISK_CHECK: "true"
+      RUSTFS_CONSOLE_ENABLE: "false"
+      RUSTFS_ADDRESS: ":9000"
+    ports:
+      - "127.0.0.1:19006:9000"
+    volumes:
+      - rustfs-data:/data
+    mem_limit: 2g
+  pipeline:
+    build: .
+    image: iceberg-lab:pyspark4
+    environment:
+      AWS_ACCESS_KEY_ID: ${RUSTFS_ACCESS_KEY}
+      AWS_SECRET_ACCESS_KEY: ${RUSTFS_SECRET_KEY}
+      S3_ENDPOINT: http://rustfs:9000
+    volumes:
+      - ./app:/app:ro
+      - ./reference:/reference:ro
+      - ./results:/results
+      - ./logs:/logs
+      - ${LAB_STATE_DIR:-./.state}:/state
+      - ${LAB_INPUT_CSV}:/input/it_vacancies_2024.csv:ro
+    mem_limit: 5g
+    depends_on:
+      - rustfs
+volumes:
+  rustfs-data:

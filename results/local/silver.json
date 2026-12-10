@@ -1,0 +1,221 @@
+{
+  "segment_rows": 3894,
+  "rows": 3894,
+  "months": [
+    {
+      "publication_month": "2023-12",
+      "count": 257
+    },
+    {
+      "publication_month": "2024-01",
+      "count": 194
+    },
+    {
+      "publication_month": "2024-02",
+      "count": 462
+    },
+    {
+      "publication_month": "2024-03",
+      "count": 568
+    },
+    {
+      "publication_month": "2024-04",
+      "count": 182
+    },
+    {
+      "publication_month": "2024-05",
+      "count": 252
+    },
+    {
+      "publication_month": "2024-06",
+      "count": 169
+    },
+    {
+      "publication_month": "2024-07",
+      "count": 426
+    },
+    {
+      "publication_month": "2024-08",
+      "count": 800
+    },
+    {
+      "publication_month": "2024-09",
+      "count": 584
+    }
+  ],
+  "partitions": [
+    {
+      "partition": {
+        "published_month": 647
+      },
+      "spec_id": 1,
+      "record_count": 257,
+      "file_count": 1,
+      "total_data_file_size_in_bytes": 390615,
+      "position_delete_record_count": 0,
+      "position_delete_file_count": 0,
+      "equality_delete_record_count": 0,
+      "equality_delete_file_count": 0,
+      "last_updated_at": "2026-12-10 10:17:23.057000",
+      "last_updated_snapshot_id": 2743795492180397777
+    },
+    {
+      "partition": {
+        "published_month": 648
+      },
+      "spec_id": 1,
+      "record_count": 194,
+      "file_count": 1,
+      "total_data_file_size_in_bytes": 299876,
+      "position_delete_record_count": 0,
+      "position_delete_file_count": 0,
+      "equality_delete_record_count": 0,
+      "equality_delete_file_count": 0,
+      "last_updated_at": "2026-12-10 10:17:23.057000",
+      "last_updated_snapshot_id": 2743795492180397777
+    },
+    {
+      "partition": {
+        "published_month": 649
+      },
+      "spec_id": 1,
+      "record_count": 462,
+      "file_count": 1,
+      "total_data_file_size_in_bytes": 708190,
+      "position_delete_record_count": 0,
+      "position_delete_file_count": 0,
+      "equality_delete_record_count": 0,
+      "equality_delete_file_count": 0,
+      "last_updated_at": "2026-12-10 10:17:23.057000",
+      "last_updated_snapshot_id": 2743795492180397777
+    },
+    {
+      "partition": {
+        "published_month": 650
+      },
+      "spec_id": 1,
+      "record_count": 568,
+      "file_count": 1,
+      "total_data_file_size_in_bytes": 979147,
+      "position_delete_record_count": 0,
+      "position_delete_file_count": 0,
+      "equality_delete_record_count": 0,
+      "equality_delete_file_count": 0,
+      "last_updated_at": "2026-12-10 10:17:23.057000",
+      "last_updated_snapshot_id": 2743795492180397777
+    },
+    {
+      "partition": {
+        "published_month": 651
+      },
+      "spec_id": 1,
+      "record_count": 182,
+      "file_count": 1,
+      "total_data_file_size_in_bytes": 313077,
+      "position_delete_record_count": 0,
+      "position_delete_file_count": 0,
+      "equality_delete_record_count": 0,
+      "equality_delete_file_count": 0,
+      "last_updated_at": "2026-12-10 10:17:23.057000",
+      "last_updated_snapshot_id": 2743795492180397777
+    },
+    {
+      "partition": {
+        "published_month": 652
+      },
+      "spec_id": 1,
+      "record_count": 252,
+      "file_count": 1,
+      "total_data_file_size_in_bytes": 411083,
+      "position_delete_record_count": 0,
+      "position_delete_file_count": 0,
+      "equality_delete_record_count": 0,
+      "equality_delete_file_count": 0,
+      "last_updated_at": "2026-12-10 10:17:23.057000",
+      "last_updated_snapshot_id": 2743795492180397777
+    },
+    {
+      "partition": {
+        "published_month": 653
+      },
+      "spec_id": 1,
+      "record_count": 169,
+      "file_count": 1,
+      "total_data_file_size_in_bytes": 267960,
+      "position_delete_record_count": 0,
+      "position_delete_file_count": 0,
+      "equality_delete_record_count": 0,
+      "equality_delete_file_count": 0,
+      "last_updated_at": "2026-12-10 10:17:23.057000",
+      "last_updated_snapshot_id": 2743795492180397777
+    },
+    {
+      "partition": {
+        "published_month": 654
+      },
+      "spec_id": 1,
+      "record_count": 426,
+      "file_count": 1,
+      "total_data_file_size_in_bytes": 694194,
+      "position_delete_record_count": 0,
+      "position_delete_file_count": 0,
+      "equality_delete_record_count": 0,
+      "equality_delete_file_count": 0,
+      "last_updated_at": "2026-12-10 10:17:23.057000",
+      "last_updated_snapshot_id": 2743795492180397777
+    },
+    {
+      "partition": {
+        "published_month": 655
+      },
+      "spec_id": 1,
+      "record_count": 800,
+      "file_count": 1,
+      "total_data_file_size_in_bytes": 1369952,
+      "position_delete_record_count": 0,
+      "position_delete_file_count": 0,
+      "equality_delete_record_count": 0,
+      "equality_delete_file_count": 0,
+      "last_updated_at": "2026-12-10 10:17:23.057000",
+      "last_updated_snapshot_id": 2743795492180397777
+    },
+    {
+      "partition": {
+        "published_month": 656
+      },
+      "spec_id": 1,
+      "record_count": 584,
+      "file_count": 1,
+      "total_data_file_size_in_bytes": 1011257,
+      "position_delete_record_count": 0,
+      "position_delete_file_count": 0,
+      "equality_delete_record_count": 0,
+      "equality_delete_file_count": 0,
+      "last_updated_at": "2026-12-10 10:17:23.057000",
+      "last_updated_snapshot_id": 2743795492180397777
+    }
+  ],
+  "skills_rows_normalized": 2869,
+  "known_net_salaries": 1331,
+  "identifier": [
+    "lab",
+    "silver"
+  ],
+  "location": "file:///state/local-warehouse/lab/silver",
+  "schema": "table {\n  1: source: optional string\n  2: vacancy_id: optional string\n  3: status: optional string\n  4: snapshot_date: optional date\n  5: published_at: optional timestamptz\n  6: area: optional string\n  7: employer_id: optional string\n  8: employer_inn: optional string\n  9: employer_ogrn: optional string\n  10: employer_name: optional string\n  11: name: optional string\n  12: role: optional string\n  13: sphere: optional string\n  14: salary_from: optional double\n  15: salary_to: optional double\n  16: currency: optional string\n  17: gross: optional boolean\n  18: experience: optional string\n  19: schedule: optional string\n  20: employment: optional string\n  21: key_skills: optional string\n  22: description: optional string\n  23: url: optional string\n  24: published_date: optional date\n  25: skills: required list<string>\n  26: _salary_raw: optional double\n  27: _salary_rur_legacy: optional double\n  28: salary_net: optional double\n}",
+  "partition_spec": "[\n  1000: published_month: month(24)\n]",
+  "metadata_location": "file:///state/local-warehouse/lab/silver/metadata/00002-cbc3c3f8-118d-4253-b1f7-6e7c0113cc64.metadata.json",
+  "current_snapshot": 2743795492180397777,
+  "files": [
+    "file:///state/local-warehouse/lab/silver/data/e0f1061e07ed49f7bdf2fe2c64b78a91.parquet",
+    "file:///state/local-warehouse/lab/silver/data/62c0e923d12d44a4943e4ff9809d0105.parquet",
+    "file:///state/local-warehouse/lab/silver/data/16fdc56d8b19423bb68ad609c9680b37.parquet",
+    "file:///state/local-warehouse/lab/silver/data/dbfa82e39b9d4e4aac69e10b7f1af8ed.parquet",
+    "file:///state/local-warehouse/lab/silver/data/4ecc96b46c354a59919abdebb4790601.parquet",
+    "file:///state/local-warehouse/lab/silver/data/48fa025ab0c14257823b251c0afcf0ff.parquet",
+    "file:///state/local-warehouse/lab/silver/data/ae200ebc364344d68e11dd4171e9a97e.parquet",
+    "file:///state/local-warehouse/lab/silver/data/92eeddcf02f94e95ab7581b4b11838f0.parquet",
+    "file:///state/local-warehouse/lab/silver/data/8a11a27d0a0146dd9ea26a655026102a.parquet",
+    "file:///state/local-warehouse/lab/silver/data/b70d1518d2c34998bd13d4636161a57e.parquet"
+  ]
+}

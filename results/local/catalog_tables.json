@@ -1,0 +1,26 @@
+[
+  {
+    "table": [
+      "lab",
+      "bronze"
+    ],
+    "metadata": "file:///state/local-warehouse/lab/bronze/metadata/00001-a29ef4eb-0149-47e8-99cd-0fba008a26a5.metadata.json",
+    "location": "file:///state/local-warehouse/lab/bronze"
+  },
+  {
+    "table": [
+      "lab",
+      "gold"
+    ],
+    "metadata": "file:///state/local-warehouse/lab/gold/metadata/00003-b0afd7b1-5c12-4f89-ae87-97c6d3e354cd.metadata.json",
+    "location": "file:///state/local-warehouse/lab/gold"
+  },
+  {
+    "table": [
+      "lab",
+      "silver"
+    ],
+    "metadata": "file:///state/local-warehouse/lab/silver/metadata/00002-cbc3c3f8-118d-4253-b1f7-6e7c0113cc64.metadata.json",
+    "location": "file:///state/local-warehouse/lab/silver"
+  }
+]
